@@ -4,6 +4,10 @@ A web-based font decision tool for designers.
 
 Designers often look at a poster, website, or brand visual and immediately ask: *"What font is this?"* But identifying a typeface is only the beginning. They also need to know what the font represents, when it should be used, and what other fonts might fit a new design concept. FontSense helps answer these questions through **font recognition**, **font knowledge**, and **intelligent recommendations** — making type decisions faster and more informed.
 
+## Design Presentation (GitHub Pages)
+
+**[View the Design Presentation Online](https://ginny00himi-oss.github.io/tingting-and-ginny.github.io/)** — Bilingual (中/EN) interactive slideshow covering design philosophy, Swiss International Style, UI/UX decisions, and more. No installation needed.
+
 ## Demo Video
 
 [Watch on YouTube](https://youtu.be/o74q-6hb5oU)
