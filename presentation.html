@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FontSense — Design Presentation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root {
+    --bg: #ffffff;
+    --fg: #000000;
+    --accent: #FF0000;
+    --gray: #999999;
+    --gray-lt: #e5e5e5;
+    --gray-dk: #333333;
+    --font-en: 'Akzidenz-Grotesk', 'Akzidenz Grotesk', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+    --font-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+    font-family: var(--font-en);
+    background: var(--bg);
+    color: var(--fg);
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* i18n toggle */
+body.lang-en .zh { display: none !important; }
+body.lang-zh .en { display: none !important; }
+
+.lang-toggle {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    z-index: 200;
+    width: 44px;
+    height: 44px;
+    border: 2px solid var(--fg);
+    background: var(--bg);
+    color: var(--fg);
+    font-size: .7rem;
+    font-weight: 900;
+    letter-spacing: .08em;
+    cursor: pointer;
+    font-family: var(--font-en);
+    transition: all .15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lang-toggle:hover { background: var(--fg); color: var(--bg); }
+
+.deck {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 100px;
+    opacity: 0;
+    transition: opacity .5s ease;
+}
+
+.slide.active {
+    display: flex;
+    opacity: 1;
+}
+
+.slide-num {
+    position: absolute;
+    top: 40px;
+    left: 100px;
+    font-size: .625rem;
+    font-weight: 700;
+    letter-spacing: .3em;
+    color: var(--accent);
+    font-family: var(--font-en);
+}
+
+.slide-logo {
+    position: absolute;
+    top: 38px;
+    right: 100px;
+    font-size: .75rem;
+    font-weight: 900;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--gray);
+}
+
+.slide-logo span { color: var(--accent); }
+
+.progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: var(--accent);
+    transition: width .3s ease;
+    z-index: 100;
+}
+
+h1 {
+    font-size: 4.5rem;
+    font-weight: 900;
+    letter-spacing: -.03em;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: -.02em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+p, li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--gray-dk);
+    font-family: var(--font-zh);
+}
+
+.subtitle {
+    font-size: .75rem;
+    font-weight: 500;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-bottom: 20px;
+    font-family: var(--font-en);
+}
+
+.accent { color: var(--accent); }
+.bold { font-weight: 900; }
+
+.divider {
+    width: 60px;
+    height: 3px;
+    background: var(--accent);
+    margin: 24px 0;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 60px;
+    align-items: center;
+    height: 100%;
+}
+
+.grid-2-equal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 32px;
+    margin-top: 40px;
+}
+
+.v-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.screenshot {
+    width: 100%;
+    border: 2px solid var(--fg);
+    display: block;
+}
+
+.screenshot-sm {
+    width: 100%;
+    border: 1px solid var(--gray-lt);
+}
+
+.screenshot-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.tag {
+    display: inline-block;
+    font-size: .6rem;
+    font-weight: 700;
+    padding: 6px 16px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    border: 2px solid var(--fg);
+    margin: 0 8px 8px 0;
+    font-family: var(--font-en);
+}
+
+.tag-accent {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.feature-card {
+    border-top: 3px solid var(--accent);
+    padding: 24px 0;
+}
+
+.feature-card h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: .9rem;
+    line-height: 1.7;
+}
+
+.quote {
+    font-size: 2.2rem;
+    font-weight: 300;
+    line-height: 1.4;
+    color: var(--fg);
+    font-family: var(--font-zh);
+    border-left: 4px solid var(--accent);
+    padding-left: 32px;
+    margin: 20px 0;
+}
+
+.quote-en {
+    font-size: 1.8rem;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.4;
+    color: var(--fg);
+    font-family: var(--font-en);
+    border-left: 4px solid var(--accent);
+    padding-left: 32px;
+    margin: 20px 0;
+}
+
+.quote-attr {
+    font-size: .75rem;
+    color: var(--gray);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    margin-top: 12px;
+    font-family: var(--font-en);
+}
+
+.timeline-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.timeline-dot {
+    width: 10px;
+    height: 10px;
+    background: var(--accent);
+    margin-top: 8px;
+    flex-shrink: 0;
+}
+
+.timeline-text h4 {
+    font-size: .9rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.timeline-text p {
+    font-size: .85rem;
+    line-height: 1.6;
+}
+
+.ux-item {
+    border: 2px solid var(--fg);
+    padding: 24px;
+}
+
+.ux-item h4 {
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+    font-family: var(--font-en);
+}
+
+.ux-item p {
+    font-size: .85rem;
+    line-height: 1.65;
+}
+
+.swatch-row {
+    display: flex;
+    gap: 16px;
+    margin: 16px 0;
+    align-items: center;
+}
+
+.swatch {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--gray-lt);
+}
+
+.swatch-label {
+    font-size: .625rem;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    color: var(--gray);
+    font-family: var(--font-en);
+    font-weight: 700;
+}
+
+.nav {
+    position: fixed;
+    bottom: 30px;
+    right: 100px;
+    display: flex;
+    gap: 12px;
+    z-index: 100;
+}
+
+.nav-btn {
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--fg);
+    background: var(--bg);
+    color: var(--fg);
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .15s;
+    font-family: var(--font-en);
+}
+
+.nav-btn:hover {
+    background: var(--fg);
+    color: var(--bg);
+}
+
+.page-indicator {
+    position: fixed;
+    bottom: 38px;
+    left: 100px;
+    font-size: .625rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    color: var(--gray);
+    font-family: var(--font-en);
+    z-index: 100;
+}
+
+.slide-dark {
+    background: #000;
+    color: #fff;
+}
+
+.slide-dark h1, .slide-dark h2, .slide-dark h3 { color: #fff; }
+.slide-dark p, .slide-dark li { color: #ccc; }
+.slide-dark .subtitle { color: #666; }
+.slide-dark .tag { border-color: #fff; color: #fff; }
+.slide-dark .ux-item { border-color: #fff; }
+.slide-dark .ux-item p { color: #aaa; }
+.slide-dark .screenshot { border-color: #333; }
+.slide-dark .swatch { border-color: #333; }
+
+ul.clean {
+    list-style: none;
+    padding: 0;
+}
+
+ul.clean li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--gray-lt);
+    font-size: 1rem;
+}
+
+ul.clean li::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    margin-right: 16px;
+    vertical-align: middle;
+}
+
+.slide-dark ul.clean li { border-color: #222; }
+
+.comparison {
+    display: grid;
+    grid-template-columns: 1fr 40px 1fr;
+    gap: 0;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.comparison-vs {
+    font-size: .75rem;
+    font-weight: 900;
+    text-align: center;
+    color: var(--accent);
+    letter-spacing: .2em;
+}
+
+.spec-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--gray-lt);
+    font-size: .85rem;
+}
+
+.spec-label {
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    font-size: .7rem;
+    font-family: var(--font-en);
+}
+
+.spec-value {
+    color: var(--gray-dk);
+}
+
+.slide-q {
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.q-layout {
+    max-width: 900px;
+}
+
+.q-label {
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 24px;
+    font-family: var(--font-en);
+}
+
+.q-text {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -.02em;
+    color: #fff;
+    font-family: var(--font-zh);
+    margin-bottom: 8px;
+}
+
+.slide-q:not(.slide-dark) .q-text {
+    color: var(--fg);
+}
+
+.q-sub {
+    font-size: .9rem;
+    color: #666;
+    letter-spacing: .04em;
+    line-height: 1.7;
+    font-family: var(--font-en);
+    max-width: 600px;
+}
+</style>
+</head>
+<body class="lang-zh">
+
+<button class="lang-toggle" id="langBtn" onclick="toggleLang()">EN</button>
+<div class="progress-bar" id="progress"></div>
+
+<div class="deck" id="deck">
+
+<!-- ============ SLIDE 01: TITLE ============ -->
+<section class="slide slide-dark">
+    <div style="display:flex;flex-direction:column;justify-content:center;height:100%">
+        <div class="subtitle" style="color:#666">DESIGN PRESENTATION</div>
+        <h1 style="font-size:5.5rem;margin-bottom:16px">FONT<span class="accent">SENSE</span></h1>
+        <div class="divider"></div>
+        <p style="font-size:1.2rem;color:#888;max-width:600px;font-family:var(--font-zh)">
+            <span class="zh">一款为设计师打造的字体识别、科普与推荐工具</span>
+            <span class="en" style="font-family:var(--font-en);letter-spacing:.03em">A font recognition, knowledge &amp; recommendation tool for designers</span>
+        </p>
+        <div style="margin-top:48px">
+            <span class="tag" style="border-color:#fff;color:#fff">SWISS INTERNATIONAL STYLE</span>
+            <span class="tag tag-accent">AKZIDENZ GROTESK</span>
+            <span class="tag" style="border-color:#fff;color:#fff">VISUAL COMMUNICATION</span>
+        </div>
+    </div>
+</section>
+
+<!-- ============ Q1: THE PROBLEM ============ -->
+<section class="slide slide-dark slide-q">
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="q-layout">
+        <div class="q-label">QUESTION 01</div>
+        <h1 class="q-text">
+            <span class="zh">"这是什么<span class="accent">字体</span>？"</span>
+            <span class="en">"What <span class="accent">font</span> is this?"</span>
+        </h1>
+        <div class="divider"></div>
+        <p class="q-sub zh">你有没有这样的经历？看到一件设计作品，风格和字体如此搭配——<br>你想从中学习，却不知道用的是什么字体。</p>
+        <p class="q-sub en">Have you ever seen a design with perfect typography — wanting to learn from it, but unable to identify the font?</p>
+    </div>
+</section>
+
+<!-- ============ A1: THE ANSWER ============ -->
+<section class="slide">
+    <div class="slide-num">A1</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="grid-2">
+        <div class="v-center">
+            <div class="subtitle">THE PAIN POINT</div>
+            <h2>
+                <span class="zh">不只是<span class="accent">名字</span>，<br>更需要<span class="accent">知识</span></span>
+                <span class="en">NOT JUST A <span class="accent">NAME</span>,<br>BUT <span class="accent">KNOWLEDGE</span></span>
+            </h2>
+            <div class="divider"></div>
+            <p class="zh" style="font-family:var(--font-zh)">
+                不仅仅是字体的外观，一款字体诞生的<strong>时间、地点、背后的历史</strong>代表着这款字体的立场与内涵，这些信息帮助设计师做出更好的设计决策。
+            </p>
+            <p class="en" style="font-family:var(--font-en);font-size:1.05rem;line-height:1.8">
+                A typeface carries more than its appearance — its <strong>origin, history, and cultural context</strong> embody its identity and meaning, helping designers make informed decisions.
+            </p>
+            <p class="zh" style="margin-top:16px;font-family:var(--font-zh)">
+                然而现有的字体识别工具只告诉你「这是什么」，却不告诉你「它代表什么」。设计师需要的是<strong>完整的字体知识</strong>。
+            </p>
+            <p class="en" style="margin-top:16px;font-family:var(--font-en);font-size:1.05rem;line-height:1.8">
+                Yet existing font identification tools only tell you <em>what it is</em>, not <em>what it stands for</em>. Designers need <strong>complete typographic knowledge</strong>.
+            </p>
+        </div>
+        <div class="v-center">
+            <div class="quote zh">
+                "字体不只是形状——<br>它是文化、历史、<br>和设计立场的载体。"
+            </div>
+            <div class="quote-en en" style="font-style:normal;font-family:var(--font-en)">
+                "A typeface is not just a shape —<br>it carries culture, history,<br>and a design position."
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ Q2: WHY BUILD IT ============ -->
+<section class="slide slide-q">
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="q-layout">
+        <div class="q-label" style="color:var(--accent)">QUESTION 02</div>
+        <h1 class="q-text" style="color:var(--fg)">
+            <span class="zh">为什么要做<br><span class="accent">FontSense</span>？</span>
+            <span class="en">Why build<br><span class="accent">FontSense</span>?</span>
+        </h1>
+        <div class="divider"></div>
+        <p class="q-sub" style="color:var(--gray)">
+            <span class="zh">是什么驱动我们做这个工具？</span>
+            <span class="en">What motivated us to build this tool?</span>
+        </p>
+    </div>
+</section>
+
+<!-- ============ A2: WHY WE BUILT IT ============ -->
+<section class="slide">
+    <div class="slide-num">A2</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="max-width:900px">
+        <div class="subtitle">OUR ANSWER</div>
+        <h2>
+            <span class="zh">不只是<span class="accent">识别</span>，<br>更是<span class="accent">理解</span></span>
+            <span class="en">NOT JUST <span class="accent">RECOGNITION</span>,<br>BUT <span class="accent">UNDERSTANDING</span></span>
+        </h2>
+        <div class="divider"></div>
+        <p class="zh" style="font-family:var(--font-zh);font-size:1.05rem;line-height:1.9;max-width:780px;margin-bottom:32px">
+            我们的目标是构建一个<strong>三合一</strong>的字体工具——从「看到」到「理解」到「选对」的完整闭环，帮助设计师用<strong>知识</strong>而不只是直觉来做决定。
+        </p>
+        <p class="en" style="font-family:var(--font-en);font-size:1.05rem;line-height:1.9;max-width:780px;margin-bottom:32px">
+            Our goal is to build a <strong>three-in-one</strong> font tool — a complete loop from "seeing" to "understanding" to "choosing right", helping designers decide with <strong>knowledge</strong>, not just intuition.
+        </p>
+        <div class="grid-3">
+            <div class="feature-card">
+                <h3>01 — <span class="accent">IDENTIFY</span></h3>
+                <p class="zh" style="font-family:var(--font-zh)">上传图片，AI 视觉模型自动识别字体。解决「这是什么字体」的第一步。</p>
+                <p class="en" style="font-family:var(--font-en)">Upload an image and let AI vision models identify the typeface. The first step to answering "what font is this?"</p>
+            </div>
+            <div class="feature-card">
+                <h3>02 — <span class="accent">KNOWLEDGE</span></h3>
+                <p class="zh" style="font-family:var(--font-zh)">不止于名字——字体的历史、精神、适用场景、情绪标签、配对建议。补齐背后的知识。</p>
+                <p class="en" style="font-family:var(--font-en)">Beyond a name — history, spirit, use cases, mood tags, and pairing suggestions. Completing the knowledge behind the font.</p>
+            </div>
+            <div class="feature-card">
+                <h3>03 — <span class="accent">RECOMMEND</span></h3>
+                <p class="zh" style="font-family:var(--font-zh)">描述你的项目，系统智能匹配最合适的字体。从识别到推荐，完整闭环。</p>
+                <p class="en" style="font-family:var(--font-en)">Describe your project, and the system intelligently matches the best typefaces. From identification to recommendation — a complete loop.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ Q3: DESIGN PHILOSOPHY ============ -->
+<section class="slide slide-dark slide-q">
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="q-layout">
+        <div class="q-label">QUESTION 03</div>
+        <h1 class="q-text">
+            <span class="zh">为什么选择<br><span class="accent">瑞士国际主义</span><br>风格？</span>
+            <span class="en">Why the<br><span class="accent">Swiss International</span><br>Typographic Style?</span>
+        </h1>
+        <div class="divider"></div>
+        <p class="q-sub">
+            <span class="zh">这种设计风格为何与 FontSense 完美契合？</span>
+            <span class="en">Why is this design philosophy a perfect fit for FontSense?</span>
+        </p>
+    </div>
+</section>
+
+<!-- ============ A3a: SWISS STYLE EXPLAINED ============ -->
+<section class="slide slide-dark">
+    <div class="slide-num">A3</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="grid-2">
+        <div class="v-center">
+            <div class="subtitle" style="color:#666">DESIGN PHILOSOPHY</div>
+            <h2>SWISS<br>INTERNATIONAL<br><span class="accent">STYLE</span></h2>
+            <div class="divider"></div>
+            <p class="zh" style="color:#aaa;font-family:var(--font-zh)">
+                瑞士国际主义风格诞生于 1950 年代，是现代平面设计的基石。它强调：
+            </p>
+            <p class="en" style="color:#aaa;font-family:var(--font-en)">
+                Born in the 1950s, the Swiss International Typographic Style is a cornerstone of modern graphic design. It emphasizes:
+            </p>
+        </div>
+        <div class="v-center">
+            <ul class="clean zh">
+                <li style="font-family:var(--font-zh)"><strong>客观性与理性</strong> — 设计应服务于内容，而非设计师的自我表达</li>
+                <li style="font-family:var(--font-zh)"><strong>网格系统</strong> — 数学化的布局带来秩序与清晰</li>
+                <li style="font-family:var(--font-zh)"><strong>无衬线字体</strong> — Akzidenz Grotesk、Helvetica 作为客观传达的工具</li>
+                <li style="font-family:var(--font-zh)"><strong>留白即呼吸</strong> — 空间本身就是设计元素</li>
+                <li style="font-family:var(--font-zh)"><strong>极简配色</strong> — 黑白为主，少量强调色承载功能性</li>
+                <li style="font-family:var(--font-zh)"><strong>信息层级</strong> — 通过字重、字号、间距建立清晰的视觉层次</li>
+            </ul>
+            <ul class="clean en">
+                <li><strong>Objectivity &amp; Rationality</strong> — Design serves content, not the designer's ego</li>
+                <li><strong>Grid Systems</strong> — Mathematical layouts bring order and clarity</li>
+                <li><strong>Sans-serif Typography</strong> — Akzidenz Grotesk, Helvetica as tools for objective communication</li>
+                <li><strong>Whitespace as Breath</strong> — Space itself is a design element</li>
+                <li><strong>Minimal Color</strong> — Black and white dominant, accent color carries function</li>
+                <li><strong>Information Hierarchy</strong> — Weight, size, and spacing create clear visual layers</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ============ A3b: WHY IT MATTERS ============ -->
+<section class="slide">
+    <div class="slide-num">A3</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="max-width:900px">
+        <div class="subtitle">WHY IT MATTERS FOR DESIGNERS</div>
+        <h2>
+            <span class="zh">瑞士风格对设计师的<span class="accent">重要性</span></span>
+            <span class="en">THE <span class="accent">IMPORTANCE</span> OF SWISS STYLE FOR DESIGNERS</span>
+        </h2>
+        <div class="divider"></div>
+        <p class="zh" style="font-size:1.1rem;line-height:2;font-family:var(--font-zh);max-width:800px">
+            瑞士国际主义不仅仅是一种视觉风格——它是一套<strong>设计方法论</strong>。学习瑞士风格意味着理解设计的本质：<strong>以用户为中心，以内容为导向，以秩序为骨架</strong>。
+        </p>
+        <p class="en" style="font-size:1.1rem;line-height:2;font-family:var(--font-en);max-width:800px">
+            Swiss International Style is more than an aesthetic — it is a <strong>design methodology</strong>. Learning it means understanding the essence of design: <strong>user-centered, content-driven, structured by order</strong>.
+        </p>
+        <div class="grid-2-equal" style="margin-top:36px">
+            <div>
+                <div class="quote-en" style="font-size:1.3rem">
+                    "The grid system is an aid, not a guarantee. It permits a number of possible uses and each designer can look for a solution appropriate to his personal style."
+                </div>
+                <div class="quote-attr">— JOSEF MÜLLER-BROCKMANN, 1981</div>
+            </div>
+            <div>
+                <p class="zh" style="font-family:var(--font-zh);font-size:1rem;line-height:1.9">
+                    我们选择瑞士风格，因为它与产品理念完美契合：<strong>工具应当透明、高效、不喧宾夺主</strong>。当设计师使用 FontSense 时，界面不应该成为干扰，而是安静地服务于核心目标。
+                </p>
+                <p class="en" style="font-family:var(--font-en);font-size:1rem;line-height:1.9">
+                    We chose Swiss Style because it aligns perfectly with our product philosophy: <strong>a tool should be transparent, efficient, and never overshadow the work</strong>. The interface serves the designer, quietly.
+                </p>
+                <p class="zh" style="margin-top:16px;font-family:var(--font-zh);font-size:1rem;line-height:1.9">
+                    正如瑞士设计所倡导的——<span class="accent" style="font-weight:700">好的设计是看不见的设计</span>。
+                </p>
+                <p class="en" style="margin-top:16px;font-family:var(--font-en);font-size:1rem;line-height:1.9">
+                    As Swiss design advocates — <span class="accent" style="font-weight:700">good design is invisible design</span>.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ Q4: TYPEFACE CHOICE ============ -->
+<section class="slide slide-q">
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="q-layout">
+        <div class="q-label" style="color:var(--accent)">QUESTION 04</div>
+        <h1 class="q-text" style="color:var(--fg)">
+            <span class="zh">为什么选择<br><span class="accent">Akzidenz Grotesk</span><br>作为英文字体？</span>
+            <span class="en">Why choose<br><span class="accent">Akzidenz Grotesk</span><br>as our typeface?</span>
+        </h1>
+        <div class="divider"></div>
+        <p class="q-sub" style="color:var(--gray)">
+            <span class="zh">这个字体选择代表了什么？</span>
+            <span class="en">What does this typeface choice represent?</span>
+        </p>
+    </div>
+</section>
+
+<!-- ============ A4: AKZIDENZ GROTESK ============ -->
+<section class="slide slide-dark">
+    <div class="slide-num">A4</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="grid-2">
+        <div class="v-center">
+            <div class="subtitle" style="color:#666">OUR ANSWER</div>
+            <h2 style="font-size:2.6rem">AKZIDENZ<br><span class="accent">GROTESK</span></h2>
+            <div class="divider"></div>
+            <div class="spec-row" style="border-color:#222">
+                <span class="spec-label" style="color:#888">FOUNDRY</span>
+                <span class="spec-value" style="color:#ccc">H. Berthold AG</span>
+            </div>
+            <div class="spec-row" style="border-color:#222">
+                <span class="spec-label" style="color:#888">YEAR</span>
+                <span class="spec-value" style="color:#ccc">1898</span>
+            </div>
+            <div class="spec-row" style="border-color:#222">
+                <span class="spec-label" style="color:#888">CLASSIFICATION</span>
+                <span class="spec-value" style="color:#ccc">Grotesque Sans-Serif</span>
+            </div>
+            <div class="spec-row" style="border-color:#222">
+                <span class="spec-label" style="color:#888">SIGNIFICANCE</span>
+                <span class="spec-value" style="color:#ccc">Helvetica's predecessor</span>
+            </div>
+        </div>
+        <div class="v-center">
+            <p class="zh" style="color:#ccc;font-family:var(--font-zh);font-size:1.05rem;line-height:1.9">
+                Akzidenz Grotesk 诞生于 1898 年，是<strong style="color:#fff">瑞士国际主义运动的「原点字体」</strong>——比 Helvetica 早了近 60 年。选择 AG 而非 Helvetica，代表着对字体历史的深度了解，代表着一种<strong style="color:#fff">专业态度与设计自觉</strong>。
+            </p>
+            <p class="en" style="color:#ccc;font-family:var(--font-en);font-size:1.05rem;line-height:1.9">
+                Born in 1898, Akzidenz Grotesk is the <strong style="color:#fff">"origin typeface" of the Swiss movement</strong> — predating Helvetica by nearly 60 years. Choosing AG over Helvetica signals a deep knowledge of typographic history, a <strong style="color:#fff">professional identity and design consciousness</strong>.
+            </p>
+            <p class="zh" style="color:#ccc;margin-top:20px;font-family:var(--font-zh);font-size:1.05rem;line-height:1.9">
+                这与 FontSense 的初心完全一致：我们做的不只是表面的识别，而是<strong style="color:#fff">帮助设计师深入字体背后的知识</strong>——<span class="accent" style="font-weight:700">真正了解字体，才能做出好设计</span>。
+            </p>
+            <p class="en" style="color:#ccc;margin-top:20px;font-family:var(--font-en);font-size:1.05rem;line-height:1.9">
+                This aligns perfectly with FontSense's mission: we go beyond surface-level identification to <strong style="color:#fff">help designers understand the story behind the type</strong> — <span class="accent" style="font-weight:700">truly knowing a typeface leads to better design</span>.
+            </p>
+            <div style="margin-top:32px;font-size:4.5rem;font-weight:100;color:#fff;letter-spacing:.02em;line-height:1.2">
+                Aa Bb Cc Dd<br>
+                <span style="font-weight:900">Ee Ff Gg Hh</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ Q5: DESIGN THINKING ============ -->
+<section class="slide slide-dark slide-q">
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="q-layout">
+        <div class="q-label">QUESTION 05</div>
+        <h1 class="q-text">
+            <span class="zh">项目<span class="accent">设计思维</span>过程</span>
+            <span class="en">Project <span class="accent">Design Thinking</span> Process</span>
+        </h1>
+        <div class="divider"></div>
+        <p class="q-sub">
+            <span class="zh">我们如何从痛点走向解决方案？</span>
+            <span class="en">How did we go from pain points to solutions?</span>
+        </p>
+    </div>
+</section>
+
+<!-- ============ A5: DESIGN THINKING PROCESS ============ -->
+<section class="slide">
+    <div class="slide-num">A5</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="max-width:1000px">
+        <div class="subtitle">OUR ANSWER</div>
+        <h2>
+            <span class="zh">设计<span class="accent">思维</span>过程</span>
+            <span class="en">DESIGN <span class="accent">THINKING</span> PROCESS</span>
+        </h2>
+        <div class="divider"></div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:32px">
+            <div style="border-top:3px solid var(--accent);padding-top:16px">
+                <div style="font-size:.625rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:8px;font-family:var(--font-en)">01 EMPATHIZE</div>
+                <h4 style="font-size:.9rem;font-weight:700;text-transform:uppercase;margin-bottom:8px"><span class="zh">共情</span><span class="en">EMPATHIZE</span></h4>
+                <p class="zh" style="font-size:.8rem;line-height:1.65;font-family:var(--font-zh)">作为设计师，我们深知「看到好字体却不知道是什么」的痛点。市面工具只给名字，不给知识。</p>
+                <p class="en" style="font-size:.8rem;line-height:1.65;font-family:var(--font-en)">As designers, we know the pain of seeing great typography without knowing what it is. Existing tools give names, not knowledge.</p>
+            </div>
+            <div style="border-top:3px solid var(--accent);padding-top:16px">
+                <div style="font-size:.625rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:8px;font-family:var(--font-en)">02 DEFINE</div>
+                <h4 style="font-size:.9rem;font-weight:700;text-transform:uppercase;margin-bottom:8px"><span class="zh">定义</span><span class="en">DEFINE</span></h4>
+                <p class="zh" style="font-size:.8rem;line-height:1.65;font-family:var(--font-zh)">设计师需要的不只是字体名称，而是完整的字体「知识档案」——历史、精神、适用场景。</p>
+                <p class="en" style="font-size:.8rem;line-height:1.65;font-family:var(--font-en)">Designers need more than a font name — they need a complete "knowledge profile": history, spirit, and usage contexts.</p>
+            </div>
+            <div style="border-top:3px solid var(--accent);padding-top:16px">
+                <div style="font-size:.625rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:8px;font-family:var(--font-en)">03 IDEATE</div>
+                <h4 style="font-size:.9rem;font-weight:700;text-transform:uppercase;margin-bottom:8px"><span class="zh">构思</span><span class="en">IDEATE</span></h4>
+                <p class="zh" style="font-size:.8rem;line-height:1.65;font-family:var(--font-zh)">三合一工具：识别 + 百科 + 推荐。用瑞士风格传达专业感与信任感。</p>
+                <p class="en" style="font-size:.8rem;line-height:1.65;font-family:var(--font-en)">Three-in-one tool: Identify + Encyclopedia + Recommend. Swiss Style conveys professionalism and trust.</p>
+            </div>
+            <div style="border-top:3px solid var(--accent);padding-top:16px">
+                <div style="font-size:.625rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:8px;font-family:var(--font-en)">04 PROTOTYPE</div>
+                <h4 style="font-size:.9rem;font-weight:700;text-transform:uppercase;margin-bottom:8px"><span class="zh">原型</span><span class="en">PROTOTYPE</span></h4>
+                <p class="zh" style="font-size:.8rem;line-height:1.65;font-family:var(--font-zh)">单页应用，三个 Tab 无缝切换。5:7 网格系统，零圆角，黑白红三色设计系统。</p>
+                <p class="en" style="font-size:.8rem;line-height:1.65;font-family:var(--font-en)">Single-page app with three seamless tabs. 5:7 grid system, zero border-radius, black-white-red design system.</p>
+            </div>
+            <div style="border-top:3px solid var(--accent);padding-top:16px">
+                <div style="font-size:.625rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:8px;font-family:var(--font-en)">05 TEST</div>
+                <h4 style="font-size:.9rem;font-weight:700;text-transform:uppercase;margin-bottom:8px"><span class="zh">测试</span><span class="en">TEST</span></h4>
+                <p class="zh" style="font-size:.8rem;line-height:1.65;font-family:var(--font-zh)">验证三个核心流程：上传→识别→知识卡、搜索→百科、描述→推荐。</p>
+                <p class="en" style="font-size:.8rem;line-height:1.65;font-family:var(--font-en)">Validated three core flows: Upload→Identify→Knowledge Card, Search→Encyclopedia, Describe→Recommend.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FEATURES INTRO ============ -->
+<section class="slide">
+    <div class="slide-num">—</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="grid-2">
+        <div class="v-center">
+            <div class="subtitle">FEATURE 01</div>
+            <h2>UPLOAD &<br><span class="accent">IDENTIFY</span></h2>
+            <div class="divider"></div>
+            <p class="zh" style="font-family:var(--font-zh)">
+                拖放、选择文件或实时拍照——三种方式上传图片。AI 视觉模型自动分析字体特征，返回候选列表。
+            </p>
+            <p class="en" style="font-family:var(--font-en)">
+                Drag-and-drop, file picker, or live camera — three ways to upload images. AI vision models analyze font features and return candidate lists.
+            </p>
+            <p class="zh" style="margin-top:12px;font-family:var(--font-zh)">
+                选择任意候选字体，立即生成<strong>完整的知识卡片</strong>——包含历史概述、设计精神、情绪标签、适用场景、配对建议。
+            </p>
+            <p class="en" style="margin-top:12px;font-family:var(--font-en)">
+                Select any candidate to instantly generate a <strong>complete knowledge card</strong> — including historical overview, design spirit, mood tags, use cases, and pairing suggestions.
+            </p>
+            <div style="margin-top:20px">
+                <span class="tag tag-accent">AI VISION</span>
+                <span class="tag">DRAG & DROP</span>
+                <span class="tag">CAMERA</span>
+                <span class="tag tag-accent">KNOWLEDGE CARD</span>
+            </div>
+        </div>
+        <div class="v-center">
+            <img src="screenshots/01_identify_light.png" class="screenshot" alt="Identify page">
+        </div>
+    </div>
+</section>
+
+<!-- ============ DEMO: GISELLE POSTER ============ -->
+<section class="slide slide-dark" style="padding:40px 50px">
+    <div class="slide-num">DEMO</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="width:100%">
+        <div class="subtitle" style="color:#666">LIVE DEMONSTRATION</div>
+        <h2>
+            <span class="zh">实际使用<span class="accent">演示</span></span>
+            <span class="en">LIVE <span class="accent">DEMO</span></span>
+        </h2>
+        <p class="zh" style="color:#aaa;font-family:var(--font-zh);margin-bottom:16px;font-size:.85rem">以 Armin Hofmann 的经典瑞士海报《Giselle》(1959) 为例，展示 FontSense 的完整使用流程——</p>
+        <p class="en" style="color:#aaa;font-family:var(--font-en);margin-bottom:16px;font-size:.85rem">Using Armin Hofmann's classic Swiss poster "Giselle" (1959) to demonstrate the complete FontSense workflow —</p>
+        <div class="divider"></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:16px">
+            <div>
+                <img src="screenshots/demo_01_recognizing.png" style="width:100%;border:1px solid #444;display:block" alt="Recognizing">
+                <div style="font-size:.65rem;letter-spacing:.12em;color:#888;margin-top:8px;font-family:var(--font-en)">STEP 1 — UPLOAD & IDENTIFY</div>
+            </div>
+            <div>
+                <img src="screenshots/demo_03_knowledge.png" style="width:100%;border:1px solid #444;display:block" alt="Knowledge">
+                <div style="font-size:.65rem;letter-spacing:.12em;color:#888;margin-top:8px;font-family:var(--font-en)">STEP 2 — RESULT & SPECIMEN</div>
+            </div>
+            <div>
+                <img src="screenshots/demo_05_knowledge_bottom.png" style="width:100%;border:1px solid #444;display:block" alt="Knowledge detail">
+                <div style="font-size:.65rem;letter-spacing:.12em;color:#888;margin-top:8px;font-family:var(--font-en)">STEP 3 — KNOWLEDGE CARD</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FEATURE: LIBRARY ============ -->
+<section class="slide">
+    <div class="slide-num">—</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="grid-2">
+        <div class="v-center">
+            <div class="subtitle">FEATURE 02</div>
+            <h2>FONT<br><span class="accent">LIBRARY</span></h2>
+            <div class="divider"></div>
+            <p class="zh" style="font-family:var(--font-zh)">
+                瑞士编目式字体百科。每款字体都有编号、分类、年份和实时试排预览。
+            </p>
+            <p class="en" style="font-family:var(--font-en)">
+                A Swiss-catalogued font encyclopedia. Every typeface has a number, classification, year, and live specimen preview.
+            </p>
+            <p class="zh" style="margin-top:12px;font-family:var(--font-zh)">
+                点击任意字体，打开详细知识卡片——OVERVIEW、SPIRIT、MOOD、BEST FOR、AVOID、PAIRING。这不是字体列表，而是<strong>字体教科书</strong>。
+            </p>
+            <p class="en" style="margin-top:12px;font-family:var(--font-en)">
+                Click any typeface to open its detailed knowledge card — OVERVIEW, SPIRIT, MOOD, BEST FOR, AVOID, PAIRING. This is not a font list, it's a <strong>font textbook</strong>.
+            </p>
+            <div style="margin-top:20px">
+                <span class="tag tag-accent">ENCYCLOPEDIA</span>
+                <span class="tag">GSAP ANIMATION</span>
+                <span class="tag">LIVE SPECIMEN</span>
+            </div>
+        </div>
+        <div class="v-center">
+            <img src="screenshots/02_library_light.png" class="screenshot" alt="Library page">
+        </div>
+    </div>
+</section>
+
+<!-- ============ FEATURE: RECOMMEND ============ -->
+<section class="slide">
+    <div class="slide-num">—</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="grid-2">
+        <div class="v-center">
+            <div class="subtitle">FEATURE 03</div>
+            <h2>SMART<br><span class="accent">RECOMMEND</span></h2>
+            <div class="divider"></div>
+            <p class="zh" style="font-family:var(--font-zh)">
+                描述你的项目——品牌调性、应用场景、目标媒介——系统智能分析并推荐最匹配的字体。
+            </p>
+            <p class="en" style="font-family:var(--font-en)">
+                Describe your project — brand tone, use case, target medium — and the system intelligently recommends the best-matching typefaces.
+            </p>
+            <p class="zh" style="margin-top:12px;font-family:var(--font-zh)">
+                每个推荐都附带匹配度评分、推荐理由和标签。点击即可跳转到知识卡片，形成从「看到」到「理解」到「选对」的<strong>完整闭环</strong>。
+            </p>
+            <p class="en" style="margin-top:12px;font-family:var(--font-en)">
+                Each recommendation includes a match score, rationale, and tags. Click to jump to the knowledge card, forming a <strong>complete loop</strong> from seeing to understanding to choosing.
+            </p>
+            <div style="margin-top:20px">
+                <span class="tag tag-accent">AI MATCHING</span>
+                <span class="tag">MATCH SCORE</span>
+                <span class="tag">CROSS-LINK</span>
+            </div>
+        </div>
+        <div class="v-center">
+            <img src="screenshots/03_recommend_light.png" class="screenshot" alt="Recommend page">
+        </div>
+    </div>
+</section>
+
+<!-- ============ Q6: UI/UX DECISIONS ============ -->
+<section class="slide slide-dark slide-q">
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="q-layout">
+        <div class="q-label">QUESTION 06</div>
+        <h1 class="q-text">
+            <span class="zh">关键 <span class="accent">UI/UX</span><br>设计决策与理由</span>
+            <span class="en">Key <span class="accent">UI/UX</span> Design<br>Decisions and<br>Their Rationale</span>
+        </h1>
+        <div class="divider"></div>
+        <p class="q-sub">
+            <span class="zh">我们做了哪些关键决策，以及为什么？</span>
+            <span class="en">What key decisions did we make, and why?</span>
+        </p>
+    </div>
+</section>
+
+<!-- ============ A6: UI/UX DECISIONS ============ -->
+<section class="slide" style="padding:40px 50px">
+    <div class="slide-num">A6</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="display:grid;grid-template-columns:6fr 5fr;gap:36px;align-items:center;width:100%">
+        <div>
+            <div class="subtitle">OUR ANSWER</div>
+            <h2 style="font-size:2.2rem">
+                <span class="zh">关键 <span class="accent">UI/UX</span> 设计决策</span>
+                <span class="en">KEY <span class="accent">UI/UX</span> DESIGN DECISIONS</span>
+            </h2>
+            <div class="divider"></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px">
+                <div class="ux-item" style="padding:14px 16px">
+                    <h4>ZERO BORDER-RADIUS</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">所有按钮、输入框、卡片均为直角——<strong>理性、精确、不妥协</strong>。</p>
+                    <p class="en">All buttons, inputs, and cards use sharp corners — <strong>rational, precise, uncompromising</strong>.</p>
+                </div>
+                <div class="ux-item" style="padding:14px 16px">
+                    <h4>5:7 GRID SYSTEM</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">左侧标题（5 份）+ 右侧操作（7 份），遵循 F 型阅读模式。</p>
+                    <p class="en">Left title (5 parts) + right action (7 parts), following the F-pattern reading model.</p>
+                </div>
+                <div class="ux-item" style="padding:14px 16px">
+                    <h4>BLACK · WHITE · RED</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">每种颜色都有<strong>明确的功能含义</strong>，不做装饰性使用。</p>
+                    <p class="en">Each color has a <strong>clear functional meaning</strong> — never decorative.</p>
+                </div>
+                <div class="ux-item" style="padding:14px 16px">
+                    <h4>NUMBERED SECTIONS</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">红色编号（01/02/03）让用户感知<strong>秩序感与专业感</strong>。</p>
+                    <p class="en">Red numbering (01/02/03) conveys <strong>order and professionalism</strong>.</p>
+                </div>
+                <div class="ux-item" style="padding:14px 16px">
+                    <h4>UNDERLINE INPUTS</h4>
+                    <p class="zh" style="font-family:var(--font-zh)"><strong>最小化视觉噪音</strong>，聚焦时变红提供明确反馈。</p>
+                    <p class="en"><strong>Minimal visual noise</strong> — turns red on focus for clear feedback.</p>
+                </div>
+                <div class="ux-item" style="padding:14px 16px">
+                    <h4>HOVER = INDENT</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">仅通过 12px 位移暗示可交互性——<strong>微妙但有效</strong>。</p>
+                    <p class="en">A 12px indent hints interactivity — <strong>subtle yet effective</strong>.</p>
+                </div>
+            </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-end">
+            <div style="font-size:.6rem;font-weight:700;letter-spacing:.2em;color:var(--accent);font-family:var(--font-en);width:85%;text-align:left">DESIGN DECISIONS IN ACTION</div>
+            <img src="screenshots/01_identify_light.png" style="width:85%;border:2px solid var(--fg);display:block" alt="Identify">
+            <img src="screenshots/demo_05_knowledge_bottom.png" style="width:85%;border:2px solid var(--fg);display:block" alt="Knowledge">
+        </div>
+    </div>
+</section>
+
+<!-- ============ A6b: DARK MODE + DESIGN SYSTEM ============ -->
+<section class="slide slide-dark">
+    <div class="slide-num">A6</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="max-width:1100px">
+        <div class="subtitle" style="color:#666">DUAL THEME SYSTEM</div>
+        <h2>LIGHT & <span class="accent">DARK</span></h2>
+        <div class="divider"></div>
+        <p class="zh" style="color:#aaa;max-width:700px;font-family:var(--font-zh)">
+            完整的亮/暗双主题——通过 CSS 变量实现无缝切换。设计师经常在暗色环境中工作，暗色模式不是附加功能，而是<strong style="color:#fff">对用户工作习惯的尊重</strong>。
+        </p>
+        <p class="en" style="color:#aaa;max-width:700px;font-family:var(--font-en)">
+            Full light/dark dual themes — seamless switching via CSS variables. Designers often work in dark environments; dark mode is not an add-on, but <strong style="color:#fff">respect for users' work habits</strong>.
+        </p>
+        <div class="screenshot-pair" style="margin-top:32px">
+            <div>
+                <img src="screenshots/01_identify_light.png" class="screenshot-sm" style="border-color:#333" alt="Light mode">
+                <div style="font-size:.6rem;letter-spacing:.15em;color:#666;margin-top:8px;text-transform:uppercase;font-family:var(--font-en)">LIGHT MODE — IDENTIFY</div>
+            </div>
+            <div>
+                <img src="screenshots/04_identify_dark.png" class="screenshot-sm" style="border-color:#333" alt="Dark mode">
+                <div style="font-size:.6rem;letter-spacing:.15em;color:#666;margin-top:8px;text-transform:uppercase;font-family:var(--font-en)">DARK MODE — IDENTIFY</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ A6c: DESIGN SYSTEM ============ -->
+<section class="slide">
+    <div class="slide-num">A6</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="max-width:1000px">
+        <div class="subtitle">DESIGN SYSTEM</div>
+        <h2>
+            <span class="zh">视觉<span class="accent">设计系统</span></span>
+            <span class="en">VISUAL <span class="accent">DESIGN SYSTEM</span></span>
+        </h2>
+        <div class="divider"></div>
+        <div class="grid-2-equal" style="margin-top:24px">
+            <div>
+                <h4 style="font-size:.75rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:16px;font-family:var(--font-en)">COLOR PALETTE</h4>
+                <div class="swatch-row">
+                    <div class="swatch" style="background:#000"></div>
+                    <div><div class="swatch-label">#000000</div><div style="font-size:.7rem;color:var(--gray)">Primary</div></div>
+                </div>
+                <div class="swatch-row">
+                    <div class="swatch" style="background:#fff;border:2px solid #000"></div>
+                    <div><div class="swatch-label">#FFFFFF</div><div style="font-size:.7rem;color:var(--gray)">Background</div></div>
+                </div>
+                <div class="swatch-row">
+                    <div class="swatch" style="background:#FF0000"></div>
+                    <div><div class="swatch-label">#FF0000</div><div style="font-size:.7rem;color:var(--gray)">Accent / CTA</div></div>
+                </div>
+                <div class="swatch-row">
+                    <div class="swatch" style="background:#999"></div>
+                    <div><div class="swatch-label">#999999</div><div style="font-size:.7rem;color:var(--gray)">Secondary text</div></div>
+                </div>
+                <div class="swatch-row">
+                    <div class="swatch" style="background:#e5e5e5"></div>
+                    <div><div class="swatch-label">#E5E5E5</div><div style="font-size:.7rem;color:var(--gray)">Borders</div></div>
+                </div>
+            </div>
+            <div>
+                <h4 style="font-size:.75rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:16px;font-family:var(--font-en)">TYPOGRAPHY</h4>
+                <div style="border-bottom:1px solid var(--gray-lt);padding:12px 0">
+                    <div class="swatch-label" style="margin-bottom:4px">ENGLISH — AKZIDENZ GROTESK</div>
+                    <div style="font-size:2rem;font-weight:100">Aa Bb Cc <span style="font-weight:900">Dd Ee Ff</span></div>
+                </div>
+                <div style="border-bottom:1px solid var(--gray-lt);padding:12px 0">
+                    <div class="swatch-label" style="margin-bottom:4px">CHINESE — NOTO SANS SC</div>
+                    <div style="font-size:1.8rem;font-weight:300;font-family:var(--font-zh)">永远热爱 <span style="font-weight:900">生活设计</span></div>
+                </div>
+                <div style="padding:12px 0">
+                    <div class="swatch-label" style="margin-bottom:8px">COMPONENTS</div>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap">
+                        <span class="tag tag-accent" style="font-size:.55rem">ACCENT BTN</span>
+                        <span class="tag" style="font-size:.55rem">OUTLINE BTN</span>
+                        <span class="tag" style="font-size:.55rem;border-color:var(--gray);color:var(--gray)">TAG</span>
+                    </div>
+                    <div style="margin-top:12px;border-bottom:2px solid var(--fg);padding:8px 0;font-size:.8rem;color:var(--gray)">Input field (underline style)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ Q7: VISUAL COMMUNICATION ============ -->
+<section class="slide slide-q">
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="q-layout">
+        <div class="q-label" style="color:var(--accent)">QUESTION 07</div>
+        <h1 class="q-text" style="color:var(--fg)">
+            <span class="zh">它如何在<span class="accent">视觉传达</span><br>设计过程中使用？</span>
+            <span class="en">How is it used in<br><span class="accent">Visual Communication</span><br>Design?</span>
+        </h1>
+        <div class="divider"></div>
+        <p class="q-sub" style="color:var(--gray)">
+            <span class="zh">FontSense 在实际设计工作中的应用场景</span>
+            <span class="en">Real-world application scenarios for FontSense</span>
+        </p>
+    </div>
+</section>
+
+<!-- ============ A7: VISUAL COMMUNICATION ============ -->
+<section class="slide">
+    <div class="slide-num">A7</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div style="max-width:900px">
+        <div class="subtitle">OUR ANSWER</div>
+        <h2>
+            <span class="zh">在视觉传达设计中的<span class="accent">应用</span></span>
+            <span class="en"><span class="accent">APPLICATIONS</span> IN VISUAL COMMUNICATION</span>
+        </h2>
+        <div class="divider"></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-text">
+                    <h4>BRANDING</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">识别竞品或灵感来源中的字体，了解其历史内涵，确保品牌用字与定位一致。</p>
+                    <p class="en">Identify fonts from competitors or inspiration sources, understand their heritage, and ensure brand typography aligns with positioning.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-text">
+                    <h4>POSTER / EXHIBITION</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">快速识别参考作品中的字体，获取配对建议，加速排版决策过程。</p>
+                    <p class="en">Quickly identify fonts in reference works, get pairing suggestions, and accelerate typographic decisions.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-text">
+                    <h4>UI/UX INTERFACE</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">输入项目描述（如「科技感后台管理系统」），获取适合屏幕阅读的字体推荐。</p>
+                    <p class="en">Enter a project description (e.g., "tech-forward admin dashboard") to get screen-optimized font recommendations.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-text">
+                    <h4>EDUCATION</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">字体知识卡片可作为教学辅助工具，帮助学生建立对经典字体的系统认知。</p>
+                    <p class="en">Font knowledge cards serve as teaching aids, helping students build systematic understanding of classic typefaces.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-text">
+                    <h4>EDITORIAL</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">通过字体情绪标签和适用场景分析，为不同类型的出版物选择最合适的排印方案。</p>
+                    <p class="en">Use mood tags and context analysis to select the best typographic scheme for different publications.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-text">
+                    <h4>MULTILINGUAL</h4>
+                    <p class="zh" style="font-family:var(--font-zh)">中英双语支持，帮助处理中英混排设计中的字体选择与配对问题。</p>
+                    <p class="en">Bilingual support helps handle font selection and pairing challenges in Chinese-English mixed typesetting.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ DEVELOPMENT BRIEF ============ -->
+<section class="slide slide-dark">
+    <div class="slide-num">—</div>
+    <div class="slide-logo">FONT<span>SENSE</span></div>
+    <div class="grid-2">
+        <div class="v-center">
+            <div class="subtitle" style="color:#666">DEVELOPMENT OVERVIEW</div>
+            <h2>
+                <span class="zh">技术<span class="accent">架构</span></span>
+                <span class="en">TECHNICAL <span class="accent">ARCHITECTURE</span></span>
+            </h2>
+            <div class="divider"></div>
+            <p class="zh" style="color:#aaa;font-family:var(--font-zh)">简要介绍开发实现——</p>
+            <p class="en" style="color:#aaa;font-family:var(--font-en)">A brief overview of the development stack —</p>
+            <ul class="clean" style="margin-top:16px">
+                <li><strong>Frontend</strong> — Vanilla HTML/CSS/JS + GSAP</li>
+                <li><strong>Backend</strong> — Python FastAPI + Uvicorn</li>
+                <li><strong>AI Vision</strong> — Multi-platform API (DashScope / Zhipu / OpenAI)</li>
+                <li><strong>Database</strong> — SQLite + JSON seed data</li>
+                <li><strong>Recommender</strong> — Keyword tag matching algorithm</li>
+                <li><strong>i18n</strong> — Bilingual dictionary system</li>
+            </ul>
+        </div>
+        <div class="v-center">
+            <div class="screenshot-pair">
+                <div>
+                    <img src="screenshots/05_library_dark.png" class="screenshot-sm" style="border-color:#333" alt="Library dark">
+                    <div style="font-size:.6rem;letter-spacing:.15em;color:#666;margin-top:8px;font-family:var(--font-en)">LIBRARY — DARK</div>
+                </div>
+                <div>
+                    <img src="screenshots/06_recommend_dark.png" class="screenshot-sm" style="border-color:#333" alt="Recommend dark">
+                    <div style="font-size:.6rem;letter-spacing:.15em;color:#666;margin-top:8px;font-family:var(--font-en)">RECOMMEND — DARK</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section class="slide slide-dark">
+    <div style="display:flex;flex-direction:column;justify-content:center;align-items:center;height:100%;text-align:center">
+        <div class="subtitle" style="color:#666;margin-bottom:32px">THANK YOU</div>
+        <h1 style="font-size:6rem;margin-bottom:20px">FONT<span class="accent">SENSE</span></h1>
+        <div class="divider" style="margin:20px auto"></div>
+        <div class="quote zh" style="border:none;padding:0;text-align:center;font-size:1.8rem;color:#888;max-width:700px;font-family:var(--font-zh)">
+            "真正了解字体，才能做出好设计。"
+        </div>
+        <div class="quote-en en" style="border:none;padding:0;text-align:center;font-size:1.8rem;color:#888;max-width:700px">
+            "Truly knowing a typeface leads to better design."
+        </div>
+        <p style="margin-top:40px;color:#555;font-size:.9rem">
+            <span class="zh" style="font-family:var(--font-zh)">识别 · 科普 · 推荐 — 为设计师打造的字体工具</span>
+            <span class="en" style="font-family:var(--font-en)">Identify · Learn · Recommend — A font tool for designers</span>
+        </p>
+        <div style="margin-top:32px">
+            <span class="tag" style="border-color:#444;color:#666">SWISS STYLE</span>
+            <span class="tag" style="border-color:#444;color:#666">AKZIDENZ GROTESK</span>
+            <span class="tag tag-accent">FONTSENSE.DESIGN</span>
+        </div>
+    </div>
+</section>
+
+</div>
+
+<!-- Navigation -->
+<div class="page-indicator" id="pageIndicator">01 / 24</div>
+<div class="nav">
+    <button class="nav-btn" id="prevBtn" onclick="prevSlide()">&larr;</button>
+    <button class="nav-btn" id="nextBtn" onclick="nextSlide()">&rarr;</button>
+</div>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll('.slide');
+const total = slides.length;
+const progress = document.getElementById('progress');
+const indicator = document.getElementById('pageIndicator');
+const langBtn = document.getElementById('langBtn');
+
+function showSlide(n) {
+    slides.forEach(s => { s.classList.remove('active'); s.style.display = 'none'; });
+    current = ((n % total) + total) % total;
+    const slide = slides[current];
+    slide.style.display = 'flex';
+    requestAnimationFrame(() => slide.classList.add('active'));
+    progress.style.width = ((current + 1) / total * 100) + '%';
+    indicator.textContent = String(current + 1).padStart(2, '0') + ' / ' + String(total).padStart(2, '0');
+
+    const isDark = slide.classList.contains('slide-dark');
+    document.querySelectorAll('.nav-btn').forEach(b => {
+        b.style.borderColor = isDark ? '#fff' : '#000';
+        b.style.color = isDark ? '#fff' : '#000';
+        b.style.background = isDark ? '#000' : '#fff';
+    });
+    indicator.style.color = isDark ? '#666' : '#999';
+
+    langBtn.style.borderColor = isDark ? '#fff' : '#000';
+    langBtn.style.color = isDark ? '#fff' : '#000';
+    langBtn.style.background = isDark ? '#000' : '#fff';
+}
+
+function nextSlide() { showSlide(current + 1); }
+function prevSlide() { showSlide(current - 1); }
+
+function toggleLang() {
+    const body = document.body;
+    if (body.classList.contains('lang-zh')) {
+        body.classList.replace('lang-zh', 'lang-en');
+        langBtn.textContent = '中';
+    } else {
+        body.classList.replace('lang-en', 'lang-zh');
+        langBtn.textContent = 'EN';
+    }
+}
+
+document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') { e.preventDefault(); nextSlide(); }
+    if (e.key === 'ArrowLeft' || e.key === 'Backspace') { e.preventDefault(); prevSlide(); }
+});
+
+let touchStartX = 0;
+document.addEventListener('touchstart', e => touchStartX = e.touches[0].clientX);
+document.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 50) dx > 0 ? prevSlide() : nextSlide();
+});
+
+showSlide(0);
+</script>
+
+</body>
+</html>

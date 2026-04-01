@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FONTSENSE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=51">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="app">
+        <header class="header">
+            <div class="header-row">
+                <h1 class="logo" id="go-home">FONT<span class="logo-accent">SENSE</span></h1>
+                <nav class="tabs">
+                    <button class="tab active" data-tab="recognize" data-i18n="tab_identify">IDENTIFY</button>
+                    <button class="tab" data-tab="explore" data-i18n="tab_library">LIBRARY</button>
+                    <button class="tab" data-tab="recommend" data-i18n="tab_recommend">RECOMMEND</button>
+                </nav>
+                <div class="header-ctrls">
+                    <button class="ctrl-btn" id="btn-theme"><span data-i18n="theme_toggle">DARK</span></button>
+                    <span class="ctrl-sep">/</span>
+                    <button class="ctrl-btn" id="btn-lang"><span id="lang-label">中文</span></button>
+                    <div id="system-status" class="status-dot"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ===== Tab 1: Identify ===== -->
+        <main class="panel active" id="panel-recognize">
+            <div id="upload-area" class="upload-area">
+                <input type="file" id="file-input" accept="image/*" class="sr-only">
+                <div class="id-grid">
+                    <div class="id-left">
+                        <span class="sec-num">01</span>
+                        <h2 class="sec-title" data-i18n="hero_title">Upload &<br>Identify</h2>
+                        <p class="sec-hint" data-i18n="hero_subtitle">JPG / PNG / WebP — clear text works best</p>
+                    </div>
+                    <div class="id-right">
+                        <div class="upload-zone" id="drop-zone">
+                            <div class="uz-cross">+</div>
+                            <p class="uz-label" data-i18n="drop_hint">DRAG & DROP</p>
+                        </div>
+                        <div class="uz-btns">
+                            <button class="btn-accent" id="btn-camera"><span data-i18n="btn_capture">CAPTURE</span></button>
+                            <label for="file-input" class="btn-outline" id="btn-upload" role="button" tabindex="0"><span data-i18n="btn_choose">CHOOSE FILE</span></label>
+                        </div>
+                        <div class="manual-row">
+                            <input type="text" id="manual-font-input" class="input-s" data-i18n-placeholder="input_placeholder" placeholder="Helvetica, 思源黑体 ...">
+                            <button class="btn-accent btn-sm" id="btn-manual-search" data-i18n="btn_search">SEARCH</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="camera-modal" class="camera-modal hidden">
+                <div class="cam-box">
+                    <div class="cam-bar">
+                        <h3 data-i18n="camera_title">CAMERA</h3>
+                        <button class="btn-x" id="btn-camera-close">&times;</button>
+                    </div>
+                    <div class="cam-view">
+                        <video id="camera-video" autoplay playsinline></video>
+                        <canvas id="camera-canvas" hidden></canvas>
+                    </div>
+                    <div class="cam-foot">
+                        <button class="btn-accent" id="btn-shutter" data-i18n="btn_capture">CAPTURE</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="recognizing" class="recognizing hidden">
+                <div class="recog-grid">
+                    <div class="recog-img"><img id="preview-img" alt="uploaded"></div>
+                    <div class="recog-info">
+                        <div class="spinner-s"></div>
+                        <h3 data-i18n="identifying">Identifying typeface...</h3>
+                        <p class="recog-hint" data-i18n="identifying_hint">Analyzing letterforms and typographic details</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="result-area" class="result-area hidden">
+                <div class="res-bar">
+                    <div class="res-thumb"><img id="result-img" alt="uploaded"></div>
+                    <div class="res-meta">
+                        <span id="result-time"></span>
+                        <span id="result-text-detected"></span>
+                    </div>
+                    <button class="btn-outline btn-sm" id="btn-retry" data-i18n="btn_retry">RE-IDENTIFY</button>
+                </div>
+                <div id="font-results"></div>
+                <div id="knowledge-generated" class="knowledge-generated hidden"></div>
+            </div>
+        </main>
+
+        <!-- ===== Tab 2: Library ===== -->
+        <main class="panel" id="panel-explore">
+            <div class="lib-header">
+                <span class="sec-num">02</span>
+                <div class="search-row">
+                    <input type="text" id="font-search" class="input-s input-search" data-i18n-placeholder="search_placeholder" placeholder="Search typefaces...">
+                </div>
+                <div id="search-suggestions" class="suggestions hidden"></div>
+            </div>
+            <div id="font-list" class="font-cards"></div>
+            <div id="knowledge-card" class="knowledge-card hidden"></div>
+        </main>
+
+        <!-- ===== Tab 3: Recommend ===== -->
+        <main class="panel" id="panel-recommend">
+            <div class="rec-grid">
+                <div class="rec-left">
+                    <span class="sec-num">03</span>
+                    <h2 class="sec-title" data-i18n="recommend_title">Describe<br>Your Project</h2>
+                    <p class="sec-hint" data-i18n="recommend_hint">Tell us about your design, and we'll recommend the right typeface.</p>
+                </div>
+                <div class="rec-right">
+                    <textarea id="brief-input" class="textarea-s" data-i18n-placeholder="recommend_placeholder" placeholder="e.g. A luxury skincare brand website, elegant, modern, premium feel..."></textarea>
+                    <div class="form-row">
+                        <div class="form-grp">
+                            <label data-i18n="label_usage">USAGE</label>
+                            <select id="brief-usage" class="select-s">
+                                <option value="" data-i18n="opt_any">Any</option>
+                                <option value="标题" data-i18n="opt_headline">Headline</option>
+                                <option value="正文" data-i18n="opt_body">Body</option>
+                                <option value="Logo">Logo</option>
+                                <option value="海报" data-i18n="opt_poster">Poster</option>
+                                <option value="UI界面">UI</option>
+                            </select>
+                        </div>
+                        <div class="form-grp">
+                            <label data-i18n="label_medium">MEDIUM</label>
+                            <select id="brief-medium" class="select-s">
+                                <option value="" data-i18n="opt_any">Any</option>
+                                <option value="屏幕" data-i18n="opt_screen">Screen</option>
+                                <option value="印刷" data-i18n="opt_print">Print</option>
+                                <option value="屏幕+印刷" data-i18n="opt_both">Both</option>
+                            </select>
+                        </div>
+                        <div class="form-grp">
+                            <label data-i18n="label_language">LANGUAGE</label>
+                            <select id="brief-lang" class="select-s">
+                                <option value="" data-i18n="opt_any">Any</option>
+                                <option value="英文">English</option>
+                                <option value="中文">中文</option>
+                                <option value="中英混排" data-i18n="opt_mixed">Mixed</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button id="btn-recommend" class="btn-accent" data-i18n="btn_get_reco">GET RECOMMENDATIONS</button>
+                </div>
+            </div>
+            <div id="recommend-result" class="recommend-result hidden"></div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/bg-animation.js?v=51"></script>
+    <script src="js/i18n.js?v=51"></script>
+    <script src="js/app.js?v=51"></script>
+</body>
+</html>

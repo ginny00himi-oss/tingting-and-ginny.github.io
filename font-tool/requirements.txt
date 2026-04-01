@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+httpx
+python-dotenv
+openai
+onnxruntime
+opencv-python-headless
+Pillow
+pytest
+anyio
+pytest-anyio

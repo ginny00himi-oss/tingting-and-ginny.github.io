@@ -1,0 +1,2418 @@
+[
+  {
+    "font_id": "noto-sans-sc",
+    "font_name": "思源黑体",
+    "classification": "sans-serif",
+    "designer": "Google & Adobe（西塚涼子主导）",
+    "foundry": "Google / Adobe",
+    "year": "2014",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
+    "description": "思源黑体（Source Han Sans / Noto Sans SC）是面向中日韩的开源无衬线家族，笔画干净、字面略宽，覆盖大量汉字与标点，是中文界面与印刷正文的标杆级选择之一。",
+    "spirit": "开放、工程化与现代中性——既尊重汉字书写传统，又服务于全球数字排版。",
+    "usage_advice": "适合 UI、长文阅读、企业视觉系统；标题与多字重混排时层次清晰。不宜用于需要强烈手写温度或复古雕版感的场景。",
+    "mood_tags": [
+      "现代",
+      "中性",
+      "清晰",
+      "包容",
+      "专业",
+      "易读"
+    ],
+    "suitable_for": [
+      "UI界面",
+      "正文排版",
+      "企业品牌",
+      "技术文档",
+      "多语言混排",
+      "无障碍阅读"
+    ],
+    "not_suitable_for": [
+      "古典书籍仿真",
+      "儿童手绘风",
+      "极繁装饰海报"
+    ],
+    "similar_fonts": [
+      "alibaba-puhuiti",
+      "sarasa-gothic",
+      "roboto"
+    ],
+    "pairing_suggestions": [
+      "思源黑体标题 + 思源宋体正文，中文信息类产品与出版的经典组合",
+      "思源黑体 + Roboto / Inter 做中英混排，Material 风格统一",
+      "思源黑体 + 霞鹜文楷引言，现代与手写温度的对比"
+    ]
+  },
+  {
+    "font_id": "noto-serif-sc",
+    "font_name": "思源宋体",
+    "classification": "serif",
+    "designer": "Google & Adobe",
+    "foundry": "Google / Adobe",
+    "year": "2017",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/noto/specimen/Noto+Serif+SC",
+    "description": "思源宋体对应中文宋体骨架，笔画有明快的衬线与切角，家族字重完整，可用于长文与标题，与思源黑体同属 Noto/Source Han 生态。",
+    "spirit": "端庄、可信与纸媒气质——在屏幕上也能保持阅读的仪式感。",
+    "usage_advice": "适合文学、杂志、品牌故事与正式公文感界面；小字号请注意行距与屏幕渲染。不适合追求几何极简或童趣插画主导的画面。",
+    "mood_tags": [
+      "优雅",
+      "正式",
+      "古典",
+      "阅读感",
+      "出版",
+      "可信"
+    ],
+    "suitable_for": [
+      "长文阅读",
+      "出版社",
+      "高端品牌文案",
+      "文化机构",
+      "学术介绍",
+      "竖排实验"
+    ],
+    "not_suitable_for": [
+      "低龄卡通",
+      "赛博朋克霓虹风",
+      "极粗展示标题"
+    ],
+    "similar_fonts": [
+      "founder-shusong",
+      "hanyi-wensong",
+      "georgia"
+    ],
+    "pairing_suggestions": [
+      "思源宋体正文 + 思源黑体小标题，层次清楚又不抢戏",
+      "思源宋体 + Georgia 做中英文学混排，人文气质一致",
+      "思源宋体标题 + 阿里巴巴普惠体说明文字，出版感与商业感并存"
+    ]
+  },
+  {
+    "font_id": "alibaba-puhuiti",
+    "font_name": "阿里巴巴普惠体",
+    "classification": "sans-serif",
+    "designer": "阿里巴巴设计团队",
+    "foundry": "Alibaba",
+    "year": "2019",
+    "license": "免费商用（遵循阿里发布条款）",
+    "source_url": "https://fonts.alibabagroup.com/",
+    "description": "阿里巴巴普惠体面向商业场景免费开放多字重中文无衬线，字面与屏显优化兼顾，常见于电商、运营物料与中小企业品牌。",
+    "spirit": "务实、普惠与商业友好——降低好字体使用门槛。",
+    "usage_advice": "适合电商详情页、营销海报、APP 内文案；注意核对最新授权范围与嵌入方式。不适合需要极致个性或艺术手写表达的品牌。",
+    "mood_tags": [
+      "现代",
+      "商业",
+      "清晰",
+      "亲和",
+      "屏显",
+      "实用"
+    ],
+    "suitable_for": [
+      "电商运营",
+      "中小企业VI",
+      "APP界面",
+      "数据看板",
+      "直播贴片",
+      "PPT"
+    ],
+    "not_suitable_for": [
+      "奢侈手工感",
+      "实验艺术书",
+      "复古金属字"
+    ],
+    "similar_fonts": [
+      "noto-sans-sc",
+      "zcool-gaoduanhei",
+      "roboto"
+    ],
+    "pairing_suggestions": [
+      "普惠体正文 + 站酷高端黑主标题，电商运营常用组合",
+      "普惠体 + 思源宋体引言，商业与文化的平衡",
+      "普惠体 + Inter 英文，中英混排保持清晰现代"
+    ]
+  },
+  {
+    "font_id": "founder-heiti",
+    "font_name": "方正黑体",
+    "classification": "sans-serif",
+    "designer": "方正字库团队",
+    "foundry": "方正字库",
+    "year": "1990年代起",
+    "license": "商业授权",
+    "source_url": "https://www.foundertype.com/",
+    "description": "方正黑体是国内印刷与屏显场景中常见的黑体家族之一，结构稳重、识别度高，常作为报刊标题与系统默认黑体的商业替代方案。",
+    "spirit": "稳重、权威与大众熟悉度——“像街上常看见的那种黑体”。",
+    "usage_advice": "适合报刊、公告、政企物料；商用务必购买授权。不适合追求开源可分发或全球多语言单一文件嵌入的纯 Web 场景。",
+    "mood_tags": [
+      "稳重",
+      "正式",
+      "清晰",
+      "大众",
+      "报刊",
+      "中性"
+    ],
+    "suitable_for": [
+      "报纸杂志",
+      "公告栏",
+      "展览导视",
+      "企业内刊",
+      "包装说明",
+      "视频字幕"
+    ],
+    "not_suitable_for": [
+      "无授权商用",
+      "手账可爱风",
+      "极细时尚刊"
+    ],
+    "similar_fonts": [
+      "noto-sans-sc",
+      "alibaba-puhuiti",
+      "zcool-gaoduanhei"
+    ],
+    "pairing_suggestions": [
+      "方正黑体标题 + 方正书宋正文，传统纸媒经典组合",
+      "方正黑体 + 思源宋体，数字出版替代传统印刷配对",
+      "方正黑体导视 + Helvetica 英文标注，机构双语场景"
+    ]
+  },
+  {
+    "font_id": "founder-shusong",
+    "font_name": "方正书宋",
+    "classification": "serif",
+    "designer": "方正字库团队",
+    "foundry": "方正字库",
+    "year": "1990年代起",
+    "license": "商业授权",
+    "source_url": "https://www.foundertype.com/",
+    "description": "方正书宋继承活字书宋传统，横细竖粗、中宫略紧，常用于书籍正文与正式印刷品，是中文出版生态中最常见的宋体之一。",
+    "spirit": "书卷气与出版正统——读者几乎不需要“适应”就能进入阅读状态。",
+    "usage_advice": "适合书籍、论文感排版、文化品牌介绍；小字号注意灰度与行距。不适合潮牌主视觉或游戏 UI 的夸张造型。",
+    "mood_tags": [
+      "优雅",
+      "古典",
+      "正式",
+      "出版",
+      "可信",
+      "书卷气"
+    ],
+    "suitable_for": [
+      "图书正文",
+      "杂志专栏",
+      "博物馆解说",
+      "律所文书感",
+      "年报",
+      "文献引用"
+    ],
+    "not_suitable_for": [
+      "赛博UI",
+      "儿童绘本主字体",
+      "夜店海报"
+    ],
+    "similar_fonts": [
+      "noto-serif-sc",
+      "hanyi-wensong"
+    ],
+    "pairing_suggestions": [
+      "方正书宋正文 + 思源黑体标题，纸电同步时易维护",
+      "方正书宋 + 方正楷体点缀引言，书卷气浓厚",
+      "方正书宋正文 + Garamond 英文引用，古典出版互补"
+    ]
+  },
+  {
+    "font_id": "founder-kaiti",
+    "font_name": "方正楷体",
+    "classification": "handwriting",
+    "designer": "方正字库团队",
+    "foundry": "方正字库",
+    "year": "1990年代起",
+    "license": "商业授权",
+    "source_url": "https://www.foundertype.com/",
+    "description": "方正楷体基于楷书规范字形，笔画顿挫清晰，常用于公文签批感、诗词与传统视觉，但本质是数字化楷体而非毛笔书法字。",
+    "spirit": "规矩、人文与东方仪式感——像认真写下的楷书。",
+    "usage_advice": "适合引用块、签名区、传统文化活动主视觉的辅字；长文全楷可读性一般。不适合科技极简主界面的大量正文。",
+    "mood_tags": [
+      "传统",
+      "书法感",
+      "温暖",
+      "人文",
+      "正式",
+      "典雅"
+    ],
+    "suitable_for": [
+      "诗词散文",
+      "书法展览物料",
+      "国学教育",
+      "节庆贺卡",
+      "卷首语",
+      "印章风排版"
+    ],
+    "not_suitable_for": [
+      "代码界面",
+      "极简瑞士风",
+      "全大写英文标题"
+    ],
+    "similar_fonts": [
+      "lxgwwenkai",
+      "noto-serif-sc",
+      "hanyi-wensong"
+    ],
+    "pairing_suggestions": [
+      "方正楷体点缀引言 + 思源黑体导航，传统又不闷",
+      "方正楷体签名区 + 方正书宋正文，正式文件场景",
+      "方正楷体 + Palatino 英文引言，中西书法性衬线呼应"
+    ]
+  },
+  {
+    "font_id": "wqy-microhei",
+    "font_name": "文泉驿微米黑",
+    "classification": "sans-serif",
+    "designer": "文泉驿社区",
+    "foundry": "文泉驿",
+    "year": "2009",
+    "license": "GPL + 字体例外（使用前请阅读授权）",
+    "source_url": "http://wenq.org/",
+    "description": "文泉驿微米黑是早期 Linux 中文界面常用开源黑体，字面紧凑、屏显优化明显，在开源生态中有历史地位。",
+    "spirit": "极客、共享与年代感——代表一代桌面用户的记忆。",
+    "usage_advice": "适合复古开源主题、教学演示；新项目可优先考虑 Noto/普惠体等更新生态。不适合追求最新 hinting 与超大字符集的商业产品默认字体。",
+    "mood_tags": [
+      "开源",
+      "屏显",
+      "紧凑",
+      "怀旧",
+      "实用",
+      "技术"
+    ],
+    "suitable_for": [
+      "Linux桌面",
+      "开源软件界面",
+      "教学演示",
+      "嵌入式说明",
+      "命令行工具",
+      "怀旧设计"
+    ],
+    "not_suitable_for": [
+      "高端时尚刊",
+      "无GPL理解的产品嵌入",
+      "超大标题展示"
+    ],
+    "similar_fonts": [
+      "noto-sans-sc",
+      "sarasa-gothic",
+      "ubuntu"
+    ],
+    "pairing_suggestions": [
+      "微米黑界面字 + 思源宋体阅读区，开源老站长经典配法",
+      "微米黑 + Courier New 终端代码块，怀旧 Linux 风格",
+      "微米黑正文 + Ubuntu 英文 UI，全开源社区技术站"
+    ]
+  },
+  {
+    "font_id": "zcool-gaoduanhei",
+    "font_name": "站酷高端黑",
+    "classification": "display",
+    "designer": "胡晓波等（站酷合作发布）",
+    "foundry": "站酷 / ZCOOL",
+    "year": "2014",
+    "license": "免费商用（遵循站酷字体说明）",
+    "source_url": "https://www.zcool.com.cn/special/zcoolfonts/",
+    "description": "站酷高端黑笔画粗重、几何感强，是中文展示黑体中的“网红”之一，常用于海报主标题与电商大促。",
+    "spirit": "力量、促销感与平面张力——喊得很大声但不幼稚。",
+    "usage_advice": "适合大标题、KV、banner；正文与小字号慎用。不适合长段落阅读或严肃金融极简风。",
+    "mood_tags": [
+      "力量",
+      "促销",
+      "几何",
+      "醒目",
+      "平面",
+      "个性"
+    ],
+    "suitable_for": [
+      "活动海报",
+      "电商首屏",
+      "综艺感标题",
+      "运动品牌",
+      "展览主标题",
+      "短视频封面"
+    ],
+    "not_suitable_for": [
+      "正文排版",
+      "医疗极简信任页",
+      "古典内页"
+    ],
+    "similar_fonts": [
+      "zcool-kuaileti",
+      "youshe-title",
+      "bebas-neue"
+    ],
+    "pairing_suggestions": [
+      "站酷高端黑主标题 + 思源黑体说明文字，层次立竿见影",
+      "站酷高端黑 + 阿里巴巴普惠体正文，大促海报常用",
+      "站酷高端黑标题 + Bebas Neue 英文数字，运动促销双语"
+    ]
+  },
+  {
+    "font_id": "zcool-kuaileti",
+    "font_name": "站酷快乐体",
+    "classification": "display",
+    "designer": "刘兵克等（站酷合作）",
+    "foundry": "站酷",
+    "year": "2015",
+    "license": "免费商用（遵循站酷字体说明）",
+    "source_url": "https://www.zcool.com.cn/special/zcoolfonts/",
+    "description": "站酷快乐体造型圆润活泼，笔画带有手写趣味，是活动、儿童与年轻化品牌常用的展示字体。",
+    "spirit": "轻松、快乐与社交感——像朋友发的表情包标题。",
+    "usage_advice": "适合亲子、美食、节日营销；正式 B2B 与律所形象请避开。不适合极简高端珠宝或 mourning 调性。",
+    "mood_tags": [
+      "活泼",
+      "年轻",
+      "趣味",
+      "圆润",
+      "创意",
+      "亲和"
+    ],
+    "suitable_for": [
+      "儿童教育",
+      "美食探店",
+      "节日海报",
+      "综艺字幕",
+      "文创周边",
+      "社媒封面"
+    ],
+    "not_suitable_for": [
+      "政府公文",
+      "投行年报",
+      "极简性冷淡品牌"
+    ],
+    "similar_fonts": [
+      "zcool-wenyi",
+      "comic-sans-ms",
+      "nunito"
+    ],
+    "pairing_suggestions": [
+      "站酷快乐体标题 + Nunito 英文正文，保持可爱但不乱",
+      "站酷快乐体活动字 + 思源黑体说明，儿童教育常用",
+      "站酷快乐体 + 阿里巴巴普惠体信息层，节日营销物料"
+    ]
+  },
+  {
+    "font_id": "zcool-wenyi",
+    "font_name": "站酷文艺体",
+    "classification": "display",
+    "designer": "站酷合作设计师",
+    "foundry": "站酷",
+    "year": "2017",
+    "license": "免费商用（遵循站酷字体说明）",
+    "source_url": "https://www.zcool.com.cn/special/zcoolfonts/",
+    "description": "站酷文艺体偏手写与展示之间，笔画有节奏感，适合文艺活动、音乐与独立品牌标题。",
+    "spirit": "文艺、随性与小众感——像市集摊位的招牌字。",
+    "usage_advice": "适合海报一句 slogan、专辑封面；小字可读性有限。不适合数据密集型仪表板。",
+    "mood_tags": [
+      "文艺",
+      "个性",
+      "手写感",
+      "装饰",
+      "独立",
+      "温暖"
+    ],
+    "suitable_for": [
+      "独立音乐",
+      "咖啡馆",
+      "文创市集",
+      "摄影展",
+      "手作品牌",
+      "vlog片头字"
+    ],
+    "not_suitable_for": [
+      "金融数据后台",
+      "医学说明书",
+      "极小号UI"
+    ],
+    "similar_fonts": [
+      "zcool-kuaileti",
+      "lxgwwenkai",
+      "playfair-display"
+    ],
+    "pairing_suggestions": [
+      "站酷文艺体主标题 + 思源宋体副标题，气质统一偏人文",
+      "站酷文艺体 slogan + 霞鹜文楷说明文字，文创市集风",
+      "站酷文艺体标题 + Lato 英文正文，独立品牌着陆页"
+    ]
+  },
+  {
+    "font_id": "hanyi-qhei",
+    "font_name": "汉仪旗黑",
+    "classification": "sans-serif",
+    "designer": "汉仪字库团队",
+    "foundry": "汉仪字库",
+    "year": "2010年代",
+    "license": "商业授权",
+    "source_url": "https://www.hanyi.com.cn/",
+    "description": "汉仪旗黑是汉仪旗黑家族的代表风格之一，现代几何与中文黑体结合，常见于品牌与屏显标题。",
+    "spirit": "精致、都市与现代品牌感。",
+    "usage_advice": "适合品牌 VI、APP 标题与广告；商用需授权。不适合无预算的个人开源分发项目。",
+    "mood_tags": [
+      "现代",
+      "都市",
+      "品牌",
+      "清晰",
+      "时尚",
+      "专业"
+    ],
+    "suitable_for": [
+      "时尚电商",
+      "美妆品牌",
+      "汽车广告",
+      "综艺包装",
+      "APP导航",
+      "短视频字幕"
+    ],
+    "not_suitable_for": [
+      "无授权使用",
+      "仿古雕版整书",
+      "像素游戏"
+    ],
+    "similar_fonts": [
+      "noto-sans-sc",
+      "avenir",
+      "montserrat"
+    ],
+    "pairing_suggestions": [
+      "汉仪旗黑标题 + 汉仪文宋正文，国货杂志常见搭配",
+      "汉仪旗黑 + Avenir 英文，时尚品牌中英混排",
+      "汉仪旗黑导航 + 思源黑体正文，APP 双层级黑体系统"
+    ]
+  },
+  {
+    "font_id": "hanyi-wensong",
+    "font_name": "汉仪文宋",
+    "classification": "serif",
+    "designer": "汉仪字库团队",
+    "foundry": "汉仪字库",
+    "year": "2010年代",
+    "license": "商业授权",
+    "source_url": "https://www.hanyi.com.cn/",
+    "description": "汉仪文宋强调阅读性与出版气质，笔画对比与字面适合杂志与文学类应用。",
+    "spirit": "文雅、沉静与纸面温度。",
+    "usage_advice": "适合文化类长文案、书名与引言；标题展示可选用更重刊宋风格字重。不适合需要卡通跳脱的儿童主视觉。",
+    "mood_tags": [
+      "优雅",
+      "阅读",
+      "出版",
+      "沉静",
+      "文化",
+      "正式"
+    ],
+    "suitable_for": [
+      "文学App",
+      "艺术画册",
+      "博物馆导览",
+      "人物专访",
+      "品牌故事",
+      "诗歌排版"
+    ],
+    "not_suitable_for": [
+      "大促倒计时海报",
+      "像素风游戏",
+      "无授权嵌入"
+    ],
+    "similar_fonts": [
+      "noto-serif-sc",
+      "founder-shusong"
+    ],
+    "pairing_suggestions": [
+      "汉仪文宋正文 + 汉仪旗黑小标题，中文杂志经典双字体",
+      "汉仪文宋 + Baskerville 英文引言，人文出版格调",
+      "汉仪文宋长文 + 思源黑体 UI 控件，文化类 App 常用"
+    ]
+  },
+  {
+    "font_id": "lxgwwenkai",
+    "font_name": "霞鹜文楷",
+    "classification": "handwriting",
+    "designer": "落霞孤鹜（LXGW）等社区维护",
+    "foundry": "社区开源",
+    "year": "2020",
+    "license": "OFL",
+    "source_url": "https://github.com/lxgw/LxgwWenKai",
+    "description": "霞鹜文楷基于 Klee One 等源改造，是广受欢迎的开源楷体，适合阅读、笔记软件与文艺 UI。",
+    "spirit": "温润、开源与日常书写感——像认真记笔记的字。",
+    "usage_advice": "适合电子书、笔记 App、引用段落；全站楷体需控制字号与行距。不适合极粗工业风主标题。",
+    "mood_tags": [
+      "温润",
+      "手写感",
+      "开源",
+      "阅读",
+      "人文",
+      "日常"
+    ],
+    "suitable_for": [
+      "阅读器",
+      "笔记软件",
+      "个人博客",
+      "手帐风PPT",
+      "诗词排版",
+      "教育课件"
+    ],
+    "not_suitable_for": [
+      "重金属音乐节海报",
+      "金融科技冷感大屏",
+      "全大写英文"
+    ],
+    "similar_fonts": [
+      "founder-kaiti",
+      "noto-serif-sc",
+      "palatino"
+    ],
+    "pairing_suggestions": [
+      "霞鹜文楷正文 + 思源黑体导航，清晰又有人味",
+      "霞鹜文楷 + Inter UI 控件，笔记软件温暖界面",
+      "霞鹜文楷引言 + 思源宋体正文，双手写/衬线文学排版"
+    ]
+  },
+  {
+    "font_id": "sarasa-gothic",
+    "font_name": "更纱黑体",
+    "classification": "monospace",
+    "designer": "贝尔（Belleve）等 / Iosevka 生态",
+    "foundry": "开源社区",
+    "year": "2018",
+    "license": "OFL",
+    "source_url": "https://github.com/be5invis/Sarasa-Gothic",
+    "description": "更纱黑体将 Iosevka 与思源黑体通过算法合成，等宽与中文对齐优秀，是程序员与终端用户的心头好。",
+    "spirit": "秩序、代码美学与中日英一体——终端里最好看的那类字。",
+    "usage_advice": "适合 IDE、终端、代码截图与文档；传统印刷书籍少用等宽做正文。不适合浪漫花体婚礼请柬主字。",
+    "mood_tags": [
+      "等宽",
+      "代码",
+      "清晰",
+      "极客",
+      "对齐",
+      "冷静"
+    ],
+    "suitable_for": [
+      "IDE",
+      "终端",
+      "技术博客",
+      "CLI工具",
+      "代码海报",
+      "开源文档"
+    ],
+    "not_suitable_for": [
+      "婚礼花体",
+      "儿童绘本",
+      "时尚大片衬线主标题"
+    ],
+    "similar_fonts": [
+      "noto-sans-sc",
+      "courier-new",
+      "ubuntu"
+    ],
+    "pairing_suggestions": [
+      "更纱黑体代码 + 思源黑体 UI 文案，技术产品风格统一",
+      "更纱黑体终端 + Inter 文档正文，开发者工具链",
+      "更纱黑体 + Roboto 英文说明，代码与 UI 一体化"
+    ]
+  },
+  {
+    "font_id": "noto-sans-mono-sc",
+    "font_name": "思源等宽（中文线）",
+    "classification": "monospace",
+    "designer": "Google & Adobe",
+    "foundry": "Google / Adobe",
+    "year": "2019",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/noto/specimen/Noto+Sans+Mono",
+    "description": "Noto Sans Mono 与思源家族同源思路，提供等宽西文与多语言支持，可与思源黑体混排保持品牌一致。",
+    "spirit": "工程一致性与全球字符覆盖。",
+    "usage_advice": "适合需要与 Noto 家族统一的代码展示、表格数字对齐场景。",
+    "mood_tags": [
+      "等宽",
+      "技术",
+      "一致",
+      "清晰",
+      "国际化",
+      "冷静"
+    ],
+    "suitable_for": [
+      "数据表格",
+      "API文档",
+      "代码块",
+      "日志展示",
+      "金融数字",
+      "多语言控制台"
+    ],
+    "not_suitable_for": [
+      "情感化手写主标题",
+      "装饰海报",
+      "儿童故事书"
+    ],
+    "similar_fonts": [
+      "sarasa-gothic",
+      "courier-new",
+      "roboto"
+    ],
+    "pairing_suggestions": [
+      "思源等宽数字区 + 思源黑体说明文字，报表稳定",
+      "思源等宽代码块 + 思源宋体正文，技术文档与阅读并存",
+      "思源等宽 + Inter 界面文案，Noto 生态一致性"
+    ]
+  },
+  {
+    "font_id": "pangmen-title",
+    "font_name": "庞门正道标题体",
+    "classification": "display",
+    "designer": "庞门正道联合发布",
+    "foundry": "庞门正道",
+    "year": "2018",
+    "license": "免费商用（遵循作者声明）",
+    "source_url": "https://www.pangmen.com/",
+    "description": "庞门正道标题体笔画粗、张力强，是中文互联网设计圈常用的免费标题字，适合强冲击 banner。",
+    "spirit": "张扬、流量感与标题党美学——适合第一眼抓住你。",
+    "usage_advice": "仅建议大字号标题；注意字距与留白。不适合内文与专业极简医疗风。",
+    "mood_tags": [
+      "醒目",
+      "力量",
+      "促销",
+      "个性",
+      "装饰",
+      "流量"
+    ],
+    "suitable_for": [
+      "短视频封面",
+      "游戏公告",
+      "课程卖点",
+      "直播预告",
+      "运动潮牌",
+      "综艺标题"
+    ],
+    "not_suitable_for": [
+      "正文",
+      "律所网站",
+      "博物馆细读"
+    ],
+    "similar_fonts": [
+      "zcool-gaoduanhei",
+      "youshe-title",
+      "impact"
+    ],
+    "pairing_suggestions": [
+      "庞门正道标题 + 思源黑体正文，信息多时不乱",
+      "庞门标题 + 阿里巴巴普惠体小字，短视频封面常用",
+      "庞门标题 + Bebas Neue 英文数字，大促双语冲击力"
+    ]
+  },
+  {
+    "font_id": "youshe-title",
+    "font_name": "优设标题黑",
+    "classification": "display",
+    "designer": "优设联合发布",
+    "foundry": "优设网",
+    "year": "2019",
+    "license": "免费商用（遵循优设说明）",
+    "source_url": "https://www.uisdc.com/",
+    "description": "优设标题黑专为标题优化，字面大、笔画粗，适合新媒体与教程封面。",
+    "spirit": "教学感、设计师社群与“好读的大标题”。",
+    "usage_advice": "适合教程、知识付费封面；与细正文对比使用。不适合古籍排版。",
+    "mood_tags": [
+      "醒目",
+      "教育",
+      "新媒体",
+      "粗体",
+      "年轻",
+      "实用"
+    ],
+    "suitable_for": [
+      "设计教程",
+      "B站封面",
+      "公众号头图",
+      "知识付费",
+      "直播课",
+      "工具类海报"
+    ],
+    "not_suitable_for": [
+      "长文小说",
+      "高端珠宝极简",
+      "小字号密集表"
+    ],
+    "similar_fonts": [
+      "pangmen-title",
+      "zcool-gaoduanhei",
+      "oswald"
+    ],
+    "pairing_suggestions": [
+      "优设标题黑 + Open Sans 英文副标，教程类视觉常用",
+      "优设标题黑标题 + 思源黑体正文，知识付费封面",
+      "优设标题黑 + Montserrat 英文大标题，设计师课程双语"
+    ]
+  },
+  {
+    "font_id": "helvetica",
+    "font_name": "Helvetica",
+    "classification": "sans-serif",
+    "designer": "Max Miedinger, Eduard Hoffmann",
+    "foundry": "Linotype / Monotype",
+    "year": "1957",
+    "license": "商业授权",
+    "source_url": "https://www.linotype.com/",
+    "description": "Helvetica 是现代主义无衬线的代名词，中性、克制、极其适合导视与品牌系统，深刻影响二十世纪平面设计。",
+    "spirit": "普世、冷静与“看不见的设计”——让信息自己说话。",
+    "usage_advice": "适合导视、企业 VI、极简海报；需要温暖手写感时请换字体。中文项目常与中文字体分轨搭配。",
+    "mood_tags": [
+      "中性",
+      "现代",
+      "国际",
+      "极简",
+      "理性",
+      "经典"
+    ],
+    "suitable_for": [
+      "导视系统",
+      "企业VI",
+      "博物馆",
+      "铁路机场",
+      "极简海报",
+      "数据标签"
+    ],
+    "not_suitable_for": [
+      "童话绘本书",
+      "巴洛克装饰",
+      "极客等宽代码"
+    ],
+    "similar_fonts": [
+      "arial",
+      "inter",
+      "roboto"
+    ],
+    "pairing_suggestions": [
+      "Helvetica 英文 + 思源黑体中文，国际化物料经典配对",
+      "Helvetica 标注 + Garamond 正文，编辑设计黄金组合",
+      "Helvetica 全大写标题 + Georgia 正文，瑞士风格传承"
+    ]
+  },
+  {
+    "font_id": "futura",
+    "font_name": "Futura",
+    "classification": "sans-serif",
+    "designer": "Paul Renner",
+    "foundry": "众多厂商",
+    "year": "1927",
+    "license": "商业授权",
+    "source_url": "https://fonts.adobe.com/fonts/futura",
+    "description": "Futura 基于几何圆形与三角构建，是包豪斯美学的字体代表，常见于时尚与科技品牌。",
+    "spirit": "几何、前瞻与太空时代浪漫。",
+    "usage_advice": "适合大标题与 Logo；小字号易显硬，注意字距。不适合需要人文衬线温度的长文。",
+    "mood_tags": [
+      "几何",
+      "现代",
+      "时尚",
+      "理性",
+      "经典",
+      "科技"
+    ],
+    "suitable_for": [
+      "Logo",
+      "海报标题",
+      "时尚品牌",
+      "科幻UI",
+      "唱片封面",
+      "展览标题"
+    ],
+    "not_suitable_for": [
+      "长文正文",
+      "手写邀请函",
+      "仿古书籍"
+    ],
+    "similar_fonts": [
+      "avenir",
+      "montserrat",
+      "century"
+    ],
+    "pairing_suggestions": [
+      "Futura 标题 + Garamond 正文，经典现代编辑设计",
+      "Futura + 思源黑体中文，几何无衬线中英混排",
+      "Futura 全大写 Logo + Avenir 正文，同源几何家族呼应"
+    ]
+  },
+  {
+    "font_id": "garamond",
+    "font_name": "Garamond",
+    "classification": "serif",
+    "designer": "Claude Garamond（后世复刻）",
+    "foundry": "多厂商复刻",
+    "year": "16世纪",
+    "license": "视具体复刻而定",
+    "source_url": "https://fonts.adobe.com/fonts/garamond-premier",
+    "description": "Garamond 系旧衬线典范，笔画对比优雅，是书籍与高端编辑设计的长青选择。",
+    "spirit": "人文、纸墨与欧洲印刷传统。",
+    "usage_advice": "适合文学、艺术画册、简历正文；屏幕小字号选好 hinting 版本。不适合粗黑促销标题。",
+    "mood_tags": [
+      "优雅",
+      "古典",
+      "阅读",
+      "人文",
+      "出版",
+      "精致"
+    ],
+    "suitable_for": [
+      "书籍",
+      "画廊画册",
+      "红酒品牌",
+      "人文杂志",
+      "论文",
+      "引言"
+    ],
+    "not_suitable_for": [
+      "像素游戏",
+      "粗黑banner",
+      "儿童卡通"
+    ],
+    "similar_fonts": [
+      "baskerville",
+      "caslon",
+      "palatino"
+    ],
+    "pairing_suggestions": [
+      "Garamond 正文 + Futura 标题，编辑设计黄金组合之一",
+      "Garamond + 思源宋体中文正文，中西古典衬线统一",
+      "Garamond 引言 + Helvetica 标签，学术出版常见"
+    ]
+  },
+  {
+    "font_id": "bodoni",
+    "font_name": "Bodoni",
+    "classification": "serif",
+    "designer": "Giambattista Bodoni",
+    "foundry": "多厂商",
+    "year": "1790年代",
+    "license": "商业授权",
+    "source_url": "https://fonts.adobe.com/fonts/bodoni",
+    "description": "Bodoni 以极致粗细对比与垂直应力著称，时尚杂志标题与高定品牌常见其身影。",
+    "spirit": "高冷、时尚与舞台灯光下的轮廓。",
+    "usage_advice": "适合时尚标题与海报；小字号与低分辨率屏需谨慎。不适合技术文档正文。",
+    "mood_tags": [
+      "时尚",
+      "对比",
+      "优雅",
+      "高冷",
+      "杂志",
+      "经典"
+    ],
+    "suitable_for": [
+      "时尚杂志",
+      "美妆大片",
+      "婚礼请柬",
+      "香水包装",
+      "艺术展",
+      "Logo字标"
+    ],
+    "not_suitable_for": [
+      "低分辨率小字",
+      "儿童App",
+      "工程图纸"
+    ],
+    "similar_fonts": [
+      "playfair-display",
+      "baskerville",
+      "garamond"
+    ],
+    "pairing_suggestions": [
+      "Bodoni 大标题 + Gill Sans 副文案，杂志封面常见",
+      "Bodoni + 思源宋体中文引言，时尚大片中英混排",
+      "Bodoni 标题 + Open Sans 正文，高对比与可读性平衡"
+    ]
+  },
+  {
+    "font_id": "gill-sans",
+    "font_name": "Gill Sans",
+    "classification": "sans-serif",
+    "designer": "Eric Gill",
+    "foundry": "Monotype",
+    "year": "1928",
+    "license": "商业授权",
+    "source_url": "https://fonts.adobe.com/fonts/gill-sans",
+    "description": "Gill Sans 是英国铁路标识级字体，人文无衬线带有书法性曲线，比 Helvetica 多一丝温度。",
+    "spirit": "英伦、人文与现代机构感。",
+    "usage_advice": "适合交通、教育、文化机构；争议设计师背景若介意可选用替代人文无衬线。不适合极客等宽场景。",
+    "mood_tags": [
+      "人文",
+      "英伦",
+      "现代",
+      "机构",
+      "清晰",
+      "经典"
+    ],
+    "suitable_for": [
+      "铁路地铁",
+      "大学物料",
+      "博物馆",
+      "广播台标",
+      "文学封面",
+      "旅游品牌"
+    ],
+    "not_suitable_for": [
+      "代码终端",
+      "重金属海报",
+      "像素艺术"
+    ],
+    "similar_fonts": [
+      "futura",
+      "avenir",
+      "lato"
+    ],
+    "pairing_suggestions": [
+      "Gill Sans + Baskerville 正文，英式编辑气质",
+      "Gill Sans 标题 + 思源黑体中文，人文无衬线双语",
+      "Gill Sans 导视 + Caslon 说明文字，博物馆/大学常用"
+    ]
+  },
+  {
+    "font_id": "arial",
+    "font_name": "Arial",
+    "classification": "sans-serif",
+    "designer": "Robin Nicholas, Patricia Saunders",
+    "foundry": "Monotype",
+    "year": "1982",
+    "license": "系统附带 / 商业授权",
+    "source_url": "https://learn.microsoft.com/typography/font-list/arial",
+    "description": "Arial 是随 Windows 普及的无衬线，形态接近 Helvetica，是办公文档与网页的默认常客。",
+    "spirit": "默认、普适与办公务实——人人都认识。",
+    "usage_advice": "适合表格、邮件、兼容优先场景；品牌差异化弱。不适合追求独特品牌字标的场景。",
+    "mood_tags": [
+      "通用",
+      "办公",
+      "中性",
+      "屏显",
+      "务实",
+      "熟悉"
+    ],
+    "suitable_for": [
+      "PPT",
+      "Excel",
+      "邮件",
+      "兼容打印",
+      "政府表格",
+      "老系统"
+    ],
+    "not_suitable_for": [
+      "高端时尚主视觉",
+      "独特品牌字标",
+      "艺术书籍"
+    ],
+    "similar_fonts": [
+      "helvetica",
+      "inter",
+      "verdana"
+    ],
+    "pairing_suggestions": [
+      "Arial + Times New Roman，传统 Office 经典配法",
+      "Arial 英文 + 思源黑体中文，兼容性优先的安全选择",
+      "Arial 标注 + Georgia 正文，屏幕友好的保守组合"
+    ]
+  },
+  {
+    "font_id": "times-new-roman",
+    "font_name": "Times New Roman",
+    "classification": "serif",
+    "designer": "Stanley Morison, Victor Lardent",
+    "foundry": "Monotype",
+    "year": "1932",
+    "license": "系统附带",
+    "source_url": "https://learn.microsoft.com/typography/font-list/times-new-roman",
+    "description": "Times New Roman 为《泰晤士报》优化，窄身经济，是论文与正式文档的默认衬线。",
+    "spirit": "权威、学术与印刷节约版面。",
+    "usage_advice": "适合论文、合同、简历；屏幕阅读可选用更现代衬线。不适合潮牌主视觉。",
+    "mood_tags": [
+      "正式",
+      "学术",
+      "传统",
+      "经济",
+      "可信",
+      "经典"
+    ],
+    "suitable_for": [
+      "论文",
+      "简历",
+      "法律文件",
+      "新闻内文",
+      "报告",
+      "书籍廉价版"
+    ],
+    "not_suitable_for": [
+      "儿童插画",
+      "赛博朋克UI",
+      "宽屏展示标题"
+    ],
+    "similar_fonts": [
+      "georgia",
+      "merriweather",
+      "domine"
+    ],
+    "pairing_suggestions": [
+      "Times New Roman 正文 + Arial 小标题，Office 经典美学",
+      "Times + Helvetica 图表标签，论文与数据混排",
+      "Times 正文 + 方正书宋中文，中英学术论文统一"
+    ]
+  },
+  {
+    "font_id": "georgia",
+    "font_name": "Georgia",
+    "classification": "serif",
+    "designer": "Matthew Carter",
+    "foundry": "Microsoft",
+    "year": "1993",
+    "license": "系统附带",
+    "source_url": "https://learn.microsoft.com/typography/font-list/georgia",
+    "description": "Georgia 为屏显优化的衬线，字腔大、x 高足，博客与新闻网站长文友好。",
+    "spirit": "可读、数字人文与早期互联网阅读记忆。",
+    "usage_advice": "适合 Web 长文、电子书；印刷可选用更细衬线。不适合几何无衬线极简主标题。",
+    "mood_tags": [
+      "屏显",
+      "可读",
+      "人文",
+      "博客",
+      "温暖",
+      "经典"
+    ],
+    "suitable_for": [
+      "博客",
+      "新闻站",
+      "电子书",
+      "邮件HTML",
+      "评论长文",
+      "文学网站"
+    ],
+    "not_suitable_for": [
+      "科技极简大屏",
+      "等宽代码",
+      "超粗展示"
+    ],
+    "similar_fonts": [
+      "merriweather",
+      "times-new-roman",
+      "domine"
+    ],
+    "pairing_suggestions": [
+      "Georgia + Verdana，微软推荐的 Web 正文双璧",
+      "Georgia 引言 + Inter 正文，博客与评论系统",
+      "Georgia + 思源宋体中文，屏幕衬线双语阅读"
+    ]
+  },
+  {
+    "font_id": "verdana",
+    "font_name": "Verdana",
+    "classification": "sans-serif",
+    "designer": "Matthew Carter",
+    "foundry": "Microsoft",
+    "year": "1996",
+    "license": "系统附带",
+    "source_url": "https://learn.microsoft.com/typography/font-list/verdana",
+    "description": "Verdana 为大字号与小字号屏显优化，字宽较宽、识别度高，曾是网页无障碍推荐字体。",
+    "spirit": "清晰、友好与低视力关怀取向。",
+    "usage_advice": "适合 UI 说明、小字注释；标题张力不如窄体无衬线。不适合时尚杂志细标题。",
+    "mood_tags": [
+      "清晰",
+      "友好",
+      "屏显",
+      "无障碍",
+      "中性",
+      "实用"
+    ],
+    "suitable_for": [
+      "UI说明",
+      "小字注释",
+      "表单",
+      "无障碍网页",
+      "教育软件",
+      "老年友好界面"
+    ],
+    "not_suitable_for": [
+      "时尚窄标题",
+      "古典书籍仿真",
+      "极客终端"
+    ],
+    "similar_fonts": [
+      "arial",
+      "inter",
+      "open-sans"
+    ],
+    "pairing_suggestions": [
+      "Verdana + Georgia，经典可读 Web 组合",
+      "Verdana 说明 + Arial 标题，无障碍优先场景",
+      "Verdana 正文 + 思源黑体中文 UI，老年友好界面"
+    ]
+  },
+  {
+    "font_id": "avenir",
+    "font_name": "Avenir",
+    "classification": "sans-serif",
+    "designer": "Adrian Frutiger",
+    "foundry": "Linotype",
+    "year": "1988",
+    "license": "商业授权",
+    "source_url": "https://fonts.adobe.com/fonts/avenir",
+    "description": "Avenir 在几何与人文无衬线之间取得平衡，气质现代又不过分冷硬，常见于科技与生活方式品牌。",
+    "spirit": "克制、精致与现代都市。",
+    "usage_advice": "适合品牌、APP、PPT；与 Futura 相比更柔和。不适合复古木刻风。",
+    "mood_tags": [
+      "现代",
+      "精致",
+      "人文几何",
+      "品牌",
+      "清晰",
+      "高端"
+    ],
+    "suitable_for": [
+      "App界面",
+      "生活方式品牌",
+      "酒店",
+      "精品电商",
+      "幻灯片",
+      "数据图表标签"
+    ],
+    "not_suitable_for": [
+      "西部片海报",
+      "像素游戏",
+      "巴洛克装饰"
+    ],
+    "similar_fonts": [
+      "futura",
+      "montserrat",
+      "nunito"
+    ],
+    "pairing_suggestions": [
+      "Avenir 标题 + Garamond 正文，高端编辑风",
+      "Avenir + 思源黑体中文，精品电商与生活方式品牌",
+      "Avenir 英文正文 + 汉仪旗黑中文标题，时尚 APP"
+    ]
+  },
+  {
+    "font_id": "gotham",
+    "font_name": "Gotham",
+    "classification": "sans-serif",
+    "designer": "Tobias Frere-Jones",
+    "foundry": "Hoefler&Co / Monotype",
+    "year": "2000",
+    "license": "商业授权",
+    "source_url": "https://www.typography.com/fonts/gotham/overview",
+    "description": "Gotham 源自美国城市招牌几何无衬线，因政治竞选与大众文化走红，气质爽朗、美国味足。",
+    "spirit": "公民感、竞选舞台与城市招牌的合体。",
+    "usage_advice": "适合政治、公益、运动品牌大标题；细字重也很优雅。不适合仿古拉丁文抄本。",
+    "mood_tags": [
+      "爽朗",
+      "美国",
+      "现代",
+      "公共",
+      "醒目",
+      "都市"
+    ],
+    "suitable_for": [
+      "竞选物料",
+      "公益海报",
+      "体育品牌",
+      "纪录片标题",
+      "都市摄影展",
+      "播客封面"
+    ],
+    "not_suitable_for": [
+      "巴洛克扉页",
+      "中文书法主视觉",
+      "等宽代码"
+    ],
+    "similar_fonts": [
+      "montserrat",
+      "helvetica",
+      "din"
+    ],
+    "pairing_suggestions": [
+      "Gotham 全大写标题 + Merriweather 引言，新媒体常用",
+      "Gotham + 思源黑体中文，运动/公益品牌双语",
+      "Gotham 标题 + Georgia 正文，美式纪实编辑风"
+    ]
+  },
+  {
+    "font_id": "din",
+    "font_name": "DIN",
+    "classification": "sans-serif",
+    "designer": "Deutsches Institut für Normung 等",
+    "foundry": "FontFont / Paratype 等",
+    "year": "1931",
+    "license": "商业授权",
+    "source_url": "https://en.wikipedia.org/wiki/DIN_1451",
+    "description": "DIN 源自德国工业标准字体，直边、工程感强，常见于路标、技术与汽车领域。",
+    "spirit": "标准、工业与德式理性。",
+    "usage_advice": "适合技术品牌、路标风海报、数据界面；柔和母婴品牌慎用。不适合花体婚礼。",
+    "mood_tags": [
+      "工业",
+      "理性",
+      "标准",
+      "技术",
+      "冷静",
+      "工程"
+    ],
+    "suitable_for": [
+      "汽车",
+      "工程图纸风海报",
+      "路标导视",
+      "工具品牌",
+      "数据可视化",
+      "B端SaaS"
+    ],
+    "not_suitable_for": [
+      "婚礼花体",
+      "童话绘本",
+      "国风卷轴"
+    ],
+    "similar_fonts": [
+      "roboto",
+      "inter",
+      "helvetica"
+    ],
+    "pairing_suggestions": [
+      "DIN 英文标签 + 思源黑体中文说明，技术白皮书",
+      "DIN 数字 + Roboto 正文，工业仪表盘与 B 端产品",
+      "DIN 导视 + Frutiger 说明，工程与公共信息场景"
+    ]
+  },
+  {
+    "font_id": "frutiger",
+    "font_name": "Frutiger",
+    "classification": "sans-serif",
+    "designer": "Adrian Frutiger",
+    "foundry": "Linotype",
+    "year": "1976",
+    "license": "商业授权",
+    "source_url": "https://www.linotype.com/",
+    "description": "Frutiger 为机场导视而生，开放字腔与人性化字形让它成为导视与医疗场景的常青树。",
+    "spirit": "清晰、关怀与流动的人群——找得到路最重要。",
+    "usage_advice": "适合导视、医疗、交通软件；需要个性潮牌感时略保守。不适合装饰巴洛克。",
+    "mood_tags": [
+      "导视",
+      "清晰",
+      "人文",
+      "公共",
+      "可信",
+      "功能"
+    ],
+    "suitable_for": [
+      "机场车站",
+      "医院APP",
+      "地铁PIDS",
+      "公共信息屏",
+      "无障碍标识",
+      "政府服务"
+    ],
+    "not_suitable_for": [
+      "重金属海报",
+      "复古花体请柬",
+      "像素游戏"
+    ],
+    "similar_fonts": [
+      "avenir",
+      "open-sans",
+      "verdana"
+    ],
+    "pairing_suggestions": [
+      "Frutiger 导视 + Garamond 引言，公共服务阅读友好",
+      "Frutiger + 思源黑体中文，机场/医院双语标识",
+      "Frutiger 正文 + Avenir 标题，人文无衬线双重奏"
+    ]
+  },
+  {
+    "font_id": "baskerville",
+    "font_name": "Baskerville",
+    "classification": "serif",
+    "designer": "John Baskerville",
+    "foundry": "多厂商复刻",
+    "year": "1757",
+    "license": "视复刻而定",
+    "source_url": "https://fonts.adobe.com/fonts/baskerville-pt",
+    "description": "Baskerville 过渡衬线代表，对比强而锋利，既古典又带一丝理性冷光。",
+    "spirit": "启蒙时代、锋利与纸面高光。",
+    "usage_advice": "适合人文出版、引言、高端品牌文案；屏幕小字选好字重。不适合卡通贴纸。",
+    "mood_tags": [
+      "过渡衬线",
+      "优雅",
+      "锋利",
+      "人文",
+      "经典",
+      "出版"
+    ],
+    "suitable_for": [
+      "人文书籍",
+      "艺术评论",
+      "香水文案",
+      "博物馆",
+      "高端PPT引言",
+      "杂志专栏"
+    ],
+    "not_suitable_for": [
+      "儿童贴纸",
+      "粗黑电商",
+      "终端代码"
+    ],
+    "similar_fonts": [
+      "garamond",
+      "bodoni",
+      "caslon"
+    ],
+    "pairing_suggestions": [
+      "Baskerville 正文 + Gill Sans 标题，英伦编辑经典",
+      "Baskerville + 思源宋体中文，过渡衬线双语出版",
+      "Baskerville 引言 + Helvetica 标签，博物馆导览"
+    ]
+  },
+  {
+    "font_id": "caslon",
+    "font_name": "Caslon",
+    "classification": "serif",
+    "designer": "William Caslon",
+    "foundry": "多厂商复刻",
+    "year": "1722",
+    "license": "视复刻而定",
+    "source_url": "https://fonts.adobe.com/fonts/adobe-caslon",
+    "description": "Caslon 是老英格兰印刷的象征，“当犹豫就用 Caslon”——长文与学术气质俱佳。",
+    "spirit": "学院、沉稳与油墨渗透纸纤维的味道。",
+    "usage_advice": "适合学术、文学、博物馆；现代潮牌主视觉需另选。不适合粗黑促销。",
+    "mood_tags": [
+      "学院",
+      "古典",
+      "沉稳",
+      "出版",
+      "英伦",
+      "可信"
+    ],
+    "suitable_for": [
+      "大学出版社",
+      "文学杂志",
+      "历史类App",
+      "论文附录",
+      "图书馆",
+      "经典名著再版"
+    ],
+    "not_suitable_for": [
+      "赛博霓虹UI",
+      "儿童涂鸦风",
+      "超粗展示"
+    ],
+    "similar_fonts": [
+      "garamond",
+      "baskerville",
+      "palatino"
+    ],
+    "pairing_suggestions": [
+      "Caslon 正文 + Helvetica 图表标签，编辑部工作流",
+      "Caslon + 思源宋体中文，学院出版双语",
+      "Caslon 正文 + Futura 标题，古典与几何的戏剧对比"
+    ]
+  },
+  {
+    "font_id": "century",
+    "font_name": "Century Schoolbook",
+    "classification": "serif",
+    "designer": "Morris Fuller Benton 等",
+    "foundry": "Monotype 等",
+    "year": "1919",
+    "license": "系统/商业",
+    "source_url": "https://learn.microsoft.com/typography/font-list/century-schoolbook",
+    "description": "Century Schoolbook 为教科书可读性设计，字腔开放，是美国教材与法律文本常见选择。",
+    "spirit": "教育、可读与美式教材正统。",
+    "usage_advice": "适合教育类 App、儿童长文；时尚大片标题请换字体。不适合科技暗黑模式极简。",
+    "mood_tags": [
+      "教育",
+      "可读",
+      "正式",
+      "传统",
+      "教材",
+      "可信"
+    ],
+    "suitable_for": [
+      "教材",
+      "儿童小说",
+      "法律引用",
+      "百科全书风",
+      "慕课讲义",
+      "打印试卷"
+    ],
+    "not_suitable_for": [
+      "夜店海报",
+      "科幻HUD",
+      "极细时尚刊"
+    ],
+    "similar_fonts": [
+      "georgia",
+      "merriweather",
+      "palatino"
+    ],
+    "pairing_suggestions": [
+      "Century Schoolbook 正文 + Arial 说明，校园风稳妥",
+      "Century + 思源宋体中文，教材双语排版",
+      "Century 正文 + Montserrat 标题，教育平台着陆页"
+    ]
+  },
+  {
+    "font_id": "palatino",
+    "font_name": "Palatino",
+    "classification": "serif",
+    "designer": "Hermann Zapf",
+    "foundry": "Linotype",
+    "year": "1949",
+    "license": "系统/商业",
+    "source_url": "https://fonts.adobe.com/fonts/palatino",
+    "description": "Palatino 笔画优雅、略带宽味，是书籍与名片常见衬线，数字版广泛用于办公与出版。",
+    "spirit": "书法性、温暖与经典书卷气。",
+    "usage_advice": "适合书籍、引言、名片；全大写标题易显弱。不适合工业路标风。",
+    "mood_tags": [
+      "优雅",
+      "书法性",
+      "温暖",
+      "书籍",
+      "经典",
+      "人文"
+    ],
+    "suitable_for": [
+      "小说",
+      "诗集",
+      "邀请函",
+      "名片",
+      "音乐节目单",
+      "艺术简介"
+    ],
+    "not_suitable_for": [
+      "工业DIN风",
+      "像素游戏",
+      "超粗电商"
+    ],
+    "similar_fonts": [
+      "garamond",
+      "baskerville",
+      "times-new-roman"
+    ],
+    "pairing_suggestions": [
+      "Palatino 正文 + Helvetica 标签，名片与简历经典配",
+      "Palatino + 霞鹜文楷中文引言，书法性衬线中西呼应",
+      "Palatino 诗集 + Gill Sans 封面字，优雅音乐会节目单"
+    ]
+  },
+  {
+    "font_id": "comic-sans-ms",
+    "font_name": "Comic Sans MS",
+    "classification": "handwriting",
+    "designer": "Vincent Connare",
+    "foundry": "Microsoft",
+    "year": "1994",
+    "license": "系统附带",
+    "source_url": "https://learn.microsoft.com/typography/font-list/comic-sans-ms",
+    "description": "Comic Sans 模仿非正式手写，因滥用成梗，但在儿童、特殊教育与轻松场景仍有其价值。",
+    "spirit": "轻松、童趣与互联网迷因的双面体。",
+    "usage_advice": "适合儿童内容、漫画辅助说明；正式商务与金融请避免。不适合律所首页。",
+    "mood_tags": [
+      "轻松",
+      "童趣",
+      "非正式",
+      "手写感",
+      "亲和",
+      "争议"
+    ],
+    "suitable_for": [
+      "儿童课件",
+      "幼儿园海报",
+      "宠物店",
+      "派对邀请",
+      "漫画对白",
+      "轻松简报"
+    ],
+    "not_suitable_for": [
+      "讣告",
+      "投行路演",
+      "政府公文",
+      "医疗严肃告知"
+    ],
+    "similar_fonts": [
+      "nunito",
+      "zcool-kuaileti",
+      "impact"
+    ],
+    "pairing_suggestions": [
+      "Comic Sans 点缀 + Arial 正文，仅限极轻松儿童场景",
+      "Comic Sans + Nunito 英文正文，派对与宠物店",
+      "Comic Sans 对白 + 站酷快乐体中文标题，漫画风格"
+    ]
+  },
+  {
+    "font_id": "impact",
+    "font_name": "Impact",
+    "classification": "display",
+    "designer": "Geoffrey Lee",
+    "foundry": "Stephenson Blake / Microsoft",
+    "year": "1965",
+    "license": "系统附带",
+    "source_url": "https://learn.microsoft.com/typography/font-list/impact",
+    "description": "Impact 极窄极粗，为报纸标题最大化字数而生，因表情包字幕再次“封神”。",
+    "spirit": "吼叫、梗图与标题栏霸权。",
+    "usage_advice": "仅适合大标题与 meme；长文与正文禁用。不适合优雅衬线内页。",
+    "mood_tags": [
+      "醒目",
+      "梗图",
+      "粗窄",
+      "张力",
+      "网络",
+      "促销"
+    ],
+    "suitable_for": [
+      "表情包",
+      "YouTube缩略图",
+      "促销横幅",
+      "电竞标题",
+      "新闻头条风",
+      "短视频花字"
+    ],
+    "not_suitable_for": [
+      "正文",
+      "简历",
+      "医疗说明",
+      "婚礼内页"
+    ],
+    "similar_fonts": [
+      "bebas-neue",
+      "oswald",
+      "pangmen-title"
+    ],
+    "pairing_suggestions": [
+      "Impact 一句标题 + Verdana 说明文字，经典 meme 结构",
+      "Impact + Open Sans 正文，YouTube 缩略图与横幅",
+      "Impact 英文 + 站酷高端黑中文标题，双语促销冲击"
+    ]
+  },
+  {
+    "font_id": "courier-new",
+    "font_name": "Courier New",
+    "classification": "monospace",
+    "designer": "Howard Kettler",
+    "foundry": "IBM / Monotype",
+    "year": "1956",
+    "license": "系统附带",
+    "source_url": "https://learn.microsoft.com/typography/font-list/courier-new",
+    "description": "Courier 打字机等宽衬线，剧本、代码与表格对齐的经典符号。",
+    "spirit": "复古打字机、编剧与终端浪漫。",
+    "usage_advice": "适合剧本格式、代码截图复古风、表格；现代 UI 可用更现代等宽。不适合时尚大片。",
+    "mood_tags": [
+      "等宽",
+      "复古",
+      "剧本",
+      "代码",
+      "打字机",
+      "冷静"
+    ],
+    "suitable_for": [
+      "剧本",
+      "代码截图",
+      "发票打印",
+      "复古海报",
+      "终端模拟",
+      "对齐表格"
+    ],
+    "not_suitable_for": [
+      "时尚衬线标题",
+      "儿童绘本",
+      "低分辨率小字"
+    ],
+    "similar_fonts": [
+      "sarasa-gothic",
+      "noto-sans-mono-sc",
+      "ubuntu"
+    ],
+    "pairing_suggestions": [
+      "Courier New 剧本正文 + Helvetica 封面，好莱坞标配",
+      "Courier New 代码块 + Inter 正文，技术博客经典",
+      "Courier New + 更纱黑体中文等宽，双语终端与表格"
+    ]
+  },
+  {
+    "font_id": "roboto",
+    "font_name": "Roboto",
+    "classification": "sans-serif",
+    "designer": "Christian Robertson",
+    "foundry": "Google",
+    "year": "2011",
+    "license": "Apache 2.0",
+    "source_url": "https://fonts.google.com/specimen/Roboto",
+    "description": "Roboto 是 Android/Material Design 默认无衬线，几何与机械骨架结合，屏显与 UI 极其成熟。",
+    "spirit": "谷歌式工程、普适与不断迭代。",
+    "usage_advice": "适合移动 App、仪表板、正文；品牌独特性一般。不适合追求稀缺手工字标的奢侈品牌。",
+    "mood_tags": [
+      "UI",
+      "现代",
+      "清晰",
+      "工程",
+      "中性",
+      "屏显"
+    ],
+    "suitable_for": [
+      "Android",
+      "仪表板",
+      "表单",
+      "技术博客",
+      "可穿戴",
+      "车载UI"
+    ],
+    "not_suitable_for": [
+      "巴洛克封面",
+      "书法主标题",
+      "复古木刻"
+    ],
+    "similar_fonts": [
+      "noto-sans-sc",
+      "inter",
+      "open-sans"
+    ],
+    "pairing_suggestions": [
+      "Roboto + 思源黑体中文，Material Design 中英混排标配",
+      "Roboto 正文 + Playfair Display 标题，APP 营销页",
+      "Roboto 正文 + Roboto Slab 引言，Google 生态同族搭配"
+    ]
+  },
+  {
+    "font_id": "open-sans",
+    "font_name": "Open Sans",
+    "classification": "sans-serif",
+    "designer": "Steve Matteson",
+    "foundry": "Google",
+    "year": "2011",
+    "license": "Apache 2.0",
+    "source_url": "https://fonts.google.com/specimen/Open+Sans",
+    "description": "Open Sans 开放、友好，是 Web 字体史上使用量极大的正文字体之一。",
+    "spirit": "开放、亲和与网页正文民主化。",
+    "usage_advice": "适合网站正文、表单、邮件；要独特品牌感需定制字重与搭配。不适合高对比时尚刊。",
+    "mood_tags": [
+      "友好",
+      "开放",
+      "Web",
+      "可读",
+      "中性",
+      "实用"
+    ],
+    "suitable_for": [
+      "企业官网",
+      "博客",
+      "SaaS",
+      "邮件模板",
+      "着陆页",
+      "帮助中心"
+    ],
+    "not_suitable_for": [
+      "高定时尚大片",
+      "极客终端",
+      "花体婚礼"
+    ],
+    "similar_fonts": [
+      "lato",
+      "roboto",
+      "nunito"
+    ],
+    "pairing_suggestions": [
+      "Open Sans + Merriweather，经典 Web 读写黄金组合",
+      "Open Sans 正文 + Montserrat 标题，着陆页与 SaaS",
+      "Open Sans + 思源黑体中文，多语言企业站安全选择"
+    ]
+  },
+  {
+    "font_id": "lato",
+    "font_name": "Lato",
+    "classification": "sans-serif",
+    "designer": "Łukasz Dziedzic",
+    "foundry": "独立 / Google Fonts",
+    "year": "2010",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Lato",
+    "description": "Lato 在夏季（Lato）诞生，气质温暖Semi-rounded，是科技与生活方式网站常用字体。",
+    "spirit": "温暖、半圆与现代友好。",
+    "usage_advice": "适合着陆页、团队介绍、SaaS；极粗展示可用别款。不适合冷硬工业 DIN 风主视觉。",
+    "mood_tags": [
+      "温暖",
+      "友好",
+      "半圆",
+      "SaaS",
+      "现代",
+      "清晰"
+    ],
+    "suitable_for": [
+      "着陆页",
+      "关于我们",
+      "教育SaaS",
+      "非营利",
+      "健康App",
+      "内部工具"
+    ],
+    "not_suitable_for": [
+      "重金属海报",
+      "巴洛克扉页",
+      "等宽代码"
+    ],
+    "similar_fonts": [
+      "nunito",
+      "open-sans",
+      "montserrat"
+    ],
+    "pairing_suggestions": [
+      "Lato 正文 + Playfair Display 标题，Landing 常见优雅组合",
+      "Lato + 思源黑体中文，温暖现代的中英混排",
+      "Lato 正文 + Oswald 全大写标题，资讯类网站"
+    ]
+  },
+  {
+    "font_id": "montserrat",
+    "font_name": "Montserrat",
+    "classification": "sans-serif",
+    "designer": "Julieta Ulanovsky",
+    "foundry": "Google Fonts",
+    "year": "2011",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Montserrat",
+    "description": "Montserrat 灵感来自布宜诺斯艾利斯街区招牌，几何感强，是海报与标题高频免费字体。",
+    "spirit": "都市招牌、拉丁热情与几何现代。",
+    "usage_advice": "适合标题、Logo、banner；正文可用但略几何硬。不适合长文仿古书籍。",
+    "mood_tags": [
+      "几何",
+      "标题",
+      "都市",
+      "现代",
+      "醒目",
+      "年轻"
+    ],
+    "suitable_for": [
+      "海报",
+      "Startup Logo",
+      "播客封面",
+      "展览标题",
+      "PPT标题",
+      "电商首屏"
+    ],
+    "not_suitable_for": [
+      "长文小说",
+      "书法卷轴",
+      "复古铜版画"
+    ],
+    "similar_fonts": [
+      "gotham",
+      "raleway",
+      "oswald"
+    ],
+    "pairing_suggestions": [
+      "Montserrat 标题 + Merriweather 正文，编辑类着陆页",
+      "Montserrat + 思源黑体中文，创业公司品牌双语",
+      "Montserrat 全大写 + Lato 正文，科技风首页"
+    ]
+  },
+  {
+    "font_id": "playfair-display",
+    "font_name": "Playfair Display",
+    "classification": "serif",
+    "designer": "Claus Eggers Sørensen",
+    "foundry": "Google Fonts",
+    "year": "2013",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Playfair+Display",
+    "description": "Playfair Display 高对比展示衬线，适合时尚博客大标题与婚礼网站。",
+    "spirit": "浪漫、编辑感与 Instagram 美学。",
+    "usage_advice": "适合标题与引言；小字号正文慎用。不适合工业说明。",
+    "mood_tags": [
+      "高对比",
+      "时尚",
+      "浪漫",
+      "展示",
+      "编辑",
+      "优雅"
+    ],
+    "suitable_for": [
+      "婚礼网站",
+      "时尚博客",
+      "美妆Landing",
+      "摄影集",
+      "咖啡馆品牌",
+      "杂志标题"
+    ],
+    "not_suitable_for": [
+      "技术白皮书正文",
+      "儿童识字卡",
+      "终端代码"
+    ],
+    "similar_fonts": [
+      "bodoni",
+      "merriweather",
+      "lato"
+    ],
+    "pairing_suggestions": [
+      "Playfair Display 标题 + Lato / Open Sans 正文，Landing 标配",
+      "Playfair Display + 思源宋体中文，浪漫编辑风双语",
+      "Playfair Display 引言 + Roboto 正文，时尚博客常用"
+    ]
+  },
+  {
+    "font_id": "merriweather",
+    "font_name": "Merriweather",
+    "classification": "serif",
+    "designer": "Sorkin Type",
+    "foundry": "Google Fonts",
+    "year": "2011",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Merriweather",
+    "description": "Merriweather 为屏显可读设计的衬线，字重跨度大，博客与新闻友好。",
+    "spirit": "屏幕上的严肃阅读——像把书搬到显示器上。",
+    "usage_advice": "适合 Web 长文、新闻；标题可用粗黑配合。不适合极客等宽界面。",
+    "mood_tags": [
+      "可读",
+      "屏显",
+      "新闻",
+      "人文",
+      "稳重",
+      "出版"
+    ],
+    "suitable_for": [
+      "新闻站",
+      "博客",
+      "文档站",
+      "电子书",
+      "评论系统",
+      "知识库"
+    ],
+    "not_suitable_for": [
+      "赛博HUD",
+      "手写婚礼",
+      "像素游戏"
+    ],
+    "similar_fonts": [
+      "georgia",
+      "domine",
+      "open-sans"
+    ],
+    "pairing_suggestions": [
+      "Merriweather 正文 + Open Sans 标题，读写黄金组合",
+      "Merriweather + Gotham 全大写标题，新媒体编辑风",
+      "Merriweather + 思源宋体中文，严肃长文双语阅读"
+    ]
+  },
+  {
+    "font_id": "bebas-neue",
+    "font_name": "Bebas Neue",
+    "classification": "display",
+    "designer": "Ryoichi Tsunekawa",
+    "foundry": "Dharma Type",
+    "year": "2010",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Bebas+Neue",
+    "description": "Bebas Neue 全大写窄长展示体，运动、音乐与海报常见，免费且冲击力强。",
+    "spirit": "全大写的呐喊与海报剩余空间榨取者。",
+    "usage_advice": "仅大标题；需要小写与正文请换字体。不适合法律条文。",
+    "mood_tags": [
+      "全大写",
+      "运动",
+      "音乐",
+      "醒目",
+      "海报",
+      "免费"
+    ],
+    "suitable_for": [
+      "海报",
+      "专辑封面",
+      "运动品牌",
+      "电影标题",
+      "Banner",
+      "T恤字"
+    ],
+    "not_suitable_for": [
+      "正文",
+      "表单",
+      "多语言小写密集语言"
+    ],
+    "similar_fonts": [
+      "oswald",
+      "impact",
+      "zcool-gaoduanhei"
+    ],
+    "pairing_suggestions": [
+      "Bebas Neue 全大写标题 + Roboto 小写说明，运动风常用",
+      "Bebas Neue + Open Sans 正文，电影海报与 Banner",
+      "Bebas Neue 数字 + 站酷高端黑中文标题，赛事双语海报"
+    ]
+  },
+  {
+    "font_id": "oswald",
+    "font_name": "Oswald",
+    "classification": "sans-serif",
+    "designer": "Vernon Adams 等",
+    "foundry": "Google Fonts",
+    "year": "2011",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Oswald",
+    "description": "Oswald 重新压缩了经典哥特无衬线风格，窄高、适合导航与标题条。",
+    "spirit": "美式窄无衬线、新闻标题与 HUD 感。",
+    "usage_advice": "适合导航、全大写标题；正文可读性一般。不适合宽体书法。",
+    "mood_tags": [
+      "窄体",
+      "标题",
+      "美式",
+      "现代",
+      "醒目",
+      "紧凑"
+    ],
+    "suitable_for": [
+      "导航栏",
+      "新闻标题",
+      "电竞",
+      "海报条",
+      "视频下三分之一",
+      "仪表盘标签"
+    ],
+    "not_suitable_for": [
+      "长文正文",
+      "低视力大段落",
+      "书法卷轴"
+    ],
+    "similar_fonts": [
+      "bebas-neue",
+      "impact",
+      "montserrat"
+    ],
+    "pairing_suggestions": [
+      "Oswald 导航/标题 + Lato 正文，资讯类常见",
+      "Oswald 全大写 + Merriweather 引言，新闻站编辑风",
+      "Oswald + 思源黑体中文正文，窄标题与中文的对比层次"
+    ]
+  },
+  {
+    "font_id": "raleway",
+    "font_name": "Raleway",
+    "classification": "sans-serif",
+    "designer": "Matt McInerney 等",
+    "foundry": "Google Fonts",
+    "year": "2012",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Raleway",
+    "description": "Raleway 极细时尚无衬线起家，现家族完整，适合轻奢与科技极简标题。",
+    "spirit": "纤细、优雅与现代橱窗感。",
+    "usage_advice": "适合大标题与引言细字重；超细在低端屏慎用。不适合儿童粗笔画。",
+    "mood_tags": [
+      "纤细",
+      "时尚",
+      "极简",
+      "优雅",
+      "现代",
+      "轻奢"
+    ],
+    "suitable_for": [
+      "时尚电商",
+      "建筑事务所",
+      "摄影集",
+      "香水",
+      "艺术简历",
+      "封面标题"
+    ],
+    "not_suitable_for": [
+      "低分辨率小字",
+      "儿童教育",
+      "户外远距标识"
+    ],
+    "similar_fonts": [
+      "montserrat",
+      "nunito",
+      "open-sans"
+    ],
+    "pairing_suggestions": [
+      "Raleway 纤细标题 + Merriweather 正文，文艺着陆页",
+      "Raleway + 思源黑体中文，轻奢品牌中英混排",
+      "Raleway 封面 + Open Sans 正文，建筑/摄影集网站"
+    ]
+  },
+  {
+    "font_id": "pt-sans",
+    "font_name": "PT Sans",
+    "classification": "sans-serif",
+    "designer": "ParaType",
+    "foundry": "ParaType",
+    "year": "2009",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/PT+Sans",
+    "description": "PT Sans 为俄文拉丁通用设计，开源且覆盖广，是国际化项目常被低估的正文选择。",
+    "spirit": "跨西里尔与拉丁的务实正文。",
+    "usage_advice": "适合多语言正文、政府开源项目；追求潮流个性需别的展示体。不适合 meme 粗字。",
+    "mood_tags": [
+      "国际化",
+      "正文",
+      "开源",
+      "中性",
+      "清晰",
+      "政务感"
+    ],
+    "suitable_for": [
+      "多语言网站",
+      "开源文档",
+      "表格",
+      "表单",
+      "新闻",
+      "百科风"
+    ],
+    "not_suitable_for": [
+      "极细时尚封面",
+      "书法卷轴",
+      "像素游戏"
+    ],
+    "similar_fonts": [
+      "open-sans",
+      "roboto",
+      "noto-sans-sc"
+    ],
+    "pairing_suggestions": [
+      "PT Sans + PT Serif（同族），俄英混排非常顺",
+      "PT Sans 正文 + 思源黑体中文，多语言政务网站",
+      "PT Sans + Montserrat 标题，百科风知识平台"
+    ]
+  },
+  {
+    "font_id": "ubuntu",
+    "font_name": "Ubuntu",
+    "classification": "sans-serif",
+    "designer": "Dalton Maag",
+    "foundry": "Canonical / Ubuntu",
+    "year": "2010",
+    "license": "Ubuntu Font Licence",
+    "source_url": "https://design.ubuntu.com/font",
+    "description": "Ubuntu 字体配套 Linux 发行版，人文无衬线带轻微圆润，开源社区辨识度高。",
+    "spirit": "开源、协作与一点点圆润的极客友好。",
+    "usage_advice": "适合开源软件、Linux UI、开发者博客；奢侈时尚略违和。不适合巴洛克书籍。",
+    "mood_tags": [
+      "开源",
+      "Linux",
+      "人文",
+      "圆润",
+      "技术",
+      "协作"
+    ],
+    "suitable_for": [
+      "Linux桌面",
+      "开源官网",
+      "黑客松物料",
+      "CLI应用品牌化",
+      "技术社区",
+      "开发者大会"
+    ],
+    "not_suitable_for": [
+      "高定珠宝",
+      "仿古雕版",
+      "政府宋体公文"
+    ],
+    "similar_fonts": [
+      "open-sans",
+      "roboto",
+      "nunito"
+    ],
+    "pairing_suggestions": [
+      "Ubuntu 界面 + Ubuntu Mono 代码块，开源文档经典",
+      "Ubuntu + 思源黑体中文，Linux 生态技术博客",
+      "Ubuntu 正文 + Oswald 标题，开发者大会物料"
+    ]
+  },
+  {
+    "font_id": "nunito",
+    "font_name": "Nunito",
+    "classification": "sans-serif",
+    "designer": "Vernon Adams 等",
+    "foundry": "Google Fonts",
+    "year": "2014",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Nunito",
+    "description": "Nunito 端到端圆润，是 App、儿童与金融科技温柔一面的常用正文字体。",
+    "spirit": "柔软、可信与亲和力——FinTech 也爱用圆一点的无衬线。",
+    "usage_advice": "适合移动端正文、儿童产品；严肃律所首页慎用。不适合锋利工业海报。",
+    "mood_tags": [
+      "圆润",
+      "友好",
+      "App",
+      "儿童",
+      "亲和",
+      "现代"
+    ],
+    "suitable_for": [
+      "移动App",
+      "儿童教育",
+      "健康记录",
+      "理财入门App",
+      "天气App",
+      "社交产品"
+    ],
+    "not_suitable_for": [
+      "律所严肃首页",
+      "重金属",
+      "巴洛克扉页"
+    ],
+    "similar_fonts": [
+      "lato",
+      "open-sans",
+      "comic-sans-ms"
+    ],
+    "pairing_suggestions": [
+      "Nunito 正文 + Montserrat 标题，柔和着陆页",
+      "Nunito + 站酷快乐体中文标题，儿童产品全套",
+      "Nunito 正文 + Playfair Display 引言，金融科技温暖面"
+    ]
+  },
+  {
+    "font_id": "inter",
+    "font_name": "Inter",
+    "classification": "sans-serif",
+    "designer": "Rasmus Andersson",
+    "foundry": "开源",
+    "year": "2017",
+    "license": "OFL",
+    "source_url": "https://rsms.me/inter/",
+    "description": "Inter 专为屏幕 UI 字号梯度优化，是当下仪表盘与 SaaS 最爱用的开源无衬线之一。",
+    "spirit": "像素对齐、密度与中立——设计师的默认 UI 字体。",
+    "usage_advice": "适合仪表板、表格、设计工具；品牌独特性弱。不适合仿古书法主标题。",
+    "mood_tags": [
+      "UI",
+      "密度",
+      "中性",
+      "现代",
+      "开源",
+      "数据"
+    ],
+    "suitable_for": [
+      "SaaS后台",
+      "设计工具",
+      "表格",
+      "组件库",
+      "暗色模式",
+      "B端"
+    ],
+    "not_suitable_for": [
+      "婚礼花体",
+      "儿童蜡笔画",
+      "巴洛克封面"
+    ],
+    "similar_fonts": [
+      "roboto",
+      "helvetica",
+      "open-sans"
+    ],
+    "pairing_suggestions": [
+      "Inter UI 正文 + Playfair Display 营销标题，B端官网常见",
+      "Inter + 思源黑体中文，SaaS 仪表盘中英混排",
+      "Inter 密排 + Merriweather 长文引言，设计工具文档"
+    ]
+  },
+  {
+    "font_id": "source-sans-3",
+    "font_name": "Source Sans 3",
+    "classification": "sans-serif",
+    "designer": "Paul D. Hunt",
+    "foundry": "Adobe",
+    "year": "2012",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Source+Sans+3",
+    "description": "Source Sans 是 Adobe 首款开源家族，人文无衬线平衡极佳，印刷与 UI 皆可。",
+    "spirit": "Adobe 开源诚意与专业排版血统。",
+    "usage_advice": "适合企业站、PDF、与思源家族混排；极客展示标题可换更几何款。不适合 meme 窄粗。",
+    "mood_tags": [
+      "人文",
+      "开源",
+      "专业",
+      "UI",
+      "PDF",
+      "现代"
+    ],
+    "suitable_for": [
+      "企业站",
+      "白皮书",
+      "用户手册",
+      "幻灯片",
+      "与思源混排",
+      "政府开源项目"
+    ],
+    "not_suitable_for": [
+      "梗图Impact",
+      "书法卷轴",
+      "像素RPG"
+    ],
+    "similar_fonts": [
+      "noto-sans-sc",
+      "open-sans",
+      "roboto"
+    ],
+    "pairing_suggestions": [
+      "Source Sans 3 + Source Serif 4，Adobe 生态一体感",
+      "Source Sans 3 + 思源黑体中文，Adobe 开源家族统一",
+      "Source Sans 3 正文 + Montserrat 标题，白皮书与幻灯片"
+    ]
+  },
+  {
+    "font_id": "domine",
+    "font_name": "Domine",
+    "classification": "serif",
+    "designer": "Pablo Impallari",
+    "foundry": "Google Fonts",
+    "year": "2012",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Domine",
+    "description": "Domine 为屏幕长文优化，字重适合 Web 引言与博客，气质稳重。",
+    "spirit": "博客时代的稳重衬线——认真写长文的样子。",
+    "usage_advice": "适合 Medium 风博客、文档；时尚大片请换 Playfair/Bodoni。不适合 HUD。",
+    "mood_tags": [
+      "博客",
+      "可读",
+      "稳重",
+      "人文",
+      "屏显",
+      "长文"
+    ],
+    "suitable_for": [
+      "博客",
+      "文档站",
+      "新闻评论",
+      "电子书",
+      "README长文",
+      "知识付费讲义"
+    ],
+    "not_suitable_for": [
+      "科幻HUD",
+      "儿童粗笔画",
+      "超细时尚刊"
+    ],
+    "similar_fonts": [
+      "merriweather",
+      "georgia",
+      "montserrat"
+    ],
+    "pairing_suggestions": [
+      "Domine 正文 + Montserrat 标题，着陆页经典",
+      "Domine 引言 + Open Sans 正文，博客与文档站",
+      "Domine + 思源宋体中文，Medium 风双语长文"
+    ]
+  },
+  {
+    "font_id": "poppins",
+    "font_name": "Poppins",
+    "classification": "sans-serif",
+    "designer": "Indian Type Foundry & Jonny Pinhorn",
+    "foundry": "Indian Type Foundry",
+    "year": "2014",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Poppins",
+    "description": "Poppins 是一款几何无衬线字体，字形以纯净的圆与直线构成，支持拉丁和天城文（Devanagari）两套书写系统，是 Google Fonts 上最受欢迎的字体之一。",
+    "spirit": "国际化、干净、积极——带着印度设计语境走向全球数字界面。",
+    "usage_advice": "适合科技产品 UI、演示文稿标题、品牌视觉。其几何性让它在大字号时极具辨识度，但纯圆几何在长文阅读中略显单调。",
+    "mood_tags": ["几何", "干净", "国际化", "活力", "现代"],
+    "suitable_for": ["科技产品UI", "演示文稿", "品牌标识", "海报标题"],
+    "not_suitable_for": ["古典文学排版", "传统中文竖排", "法律文书"],
+    "similar_fonts": ["montserrat", "nunito", "raleway"],
+    "pairing_suggestions": [
+      "Poppins 标题 + Lora 正文，几何感与书法感的对比",
+      "Poppins + 思源黑体，中英混排的现代科技风"
+    ]
+  },
+  {
+    "font_id": "lora",
+    "font_name": "Lora",
+    "classification": "serif",
+    "designer": "Cyreal",
+    "foundry": "Cyreal",
+    "year": "2011",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Lora",
+    "description": "Lora 是一款当代衬线字体，笔画根部有书法般的过渡曲线，在屏幕和印刷上都保持了出色的可读性，适合正文排版。",
+    "spirit": "温润、有故事感——在数字时代保留纸质阅读的温度。",
+    "usage_advice": "适合博客正文、电子书、杂志排版。与几何无衬线搭配可形成优雅的视觉层次。避免用于需要冷硬工业感的场景。",
+    "mood_tags": ["温润", "书卷气", "可读", "优雅", "故事感"],
+    "suitable_for": ["博客正文", "电子书", "杂志", "品牌文案"],
+    "not_suitable_for": ["工业感UI", "代码编辑器", "赛博朋克风"],
+    "similar_fonts": ["merriweather", "playfair-display", "domine"],
+    "pairing_suggestions": [
+      "Lora 正文 + Poppins 标题，温暖与几何的平衡",
+      "Lora + Roboto 导航，经典博客双字体方案"
+    ]
+  },
+  {
+    "font_id": "dancing-script",
+    "font_name": "Dancing Script",
+    "classification": "handwriting",
+    "designer": "Pablo Impallari",
+    "foundry": "Impallari Type",
+    "year": "2011",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Dancing+Script",
+    "description": "Dancing Script 是一款活泼的手写连笔字体，灵感来自 1950 年代的手写风格，笔画流畅且富有韵律感。",
+    "spirit": "随性、亲切、浪漫——像一封手写的邀请函。",
+    "usage_advice": "适合婚礼请柬、贺卡、餐厅菜单、个人品牌标识。不适合长篇正文或需要严肃专业感的场景。",
+    "mood_tags": ["浪漫", "手写", "随性", "亲切", "复古"],
+    "suitable_for": ["婚礼请柬", "贺卡", "餐厅菜单", "个人品牌"],
+    "not_suitable_for": ["正式商务文档", "代码", "学术论文"],
+    "similar_fonts": ["lxgwwenkai", "comic-sans-ms"],
+    "pairing_suggestions": [
+      "Dancing Script 标题 + Lato 正文，温暖优雅的组合",
+      "Dancing Script 装饰 + Open Sans 主体，清新活泼的布局"
+    ]
+  },
+  {
+    "font_id": "source-code-pro",
+    "font_name": "Source Code Pro",
+    "classification": "monospace",
+    "designer": "Paul D. Hunt",
+    "foundry": "Adobe",
+    "year": "2012",
+    "license": "OFL",
+    "source_url": "https://fonts.google.com/specimen/Source+Code+Pro",
+    "description": "Source Code Pro 是 Adobe 开源的等宽字体，专为代码编辑和终端显示优化，字形辨识度高，0/O、1/l/I 的区分非常清晰。",
+    "spirit": "精确、可靠、工程美学——程序员的视觉工具。",
+    "usage_advice": "适合代码编辑器、终端、技术文档中的代码块。也可用于科技品牌中展现技术感。不适合正文排版或装饰性设计。",
+    "mood_tags": ["技术", "精确", "可靠", "工程", "清晰"],
+    "suitable_for": ["代码编辑器", "终端", "技术文档", "科技品牌"],
+    "not_suitable_for": ["正文排版", "婚礼请柬", "手写风格设计"],
+    "similar_fonts": ["courier-new", "sarasa-gothic", "noto-sans-mono-sc"],
+    "pairing_suggestions": [
+      "Source Code Pro 代码块 + Inter 正文，技术博客标配",
+      "Source Code Pro + 更纱黑体，中英等宽混排的最佳选择"
+    ]
+  },
+  {
+    "font_id": "akzidenz-grotesk",
+    "font_name": "Akzidenz-Grotesk",
+    "classification": "sans-serif",
+    "designer": "H. Berthold AG（多位设计师参与）",
+    "foundry": "Berthold",
+    "year": "1898",
+    "license": "商业授权",
+    "source_url": "https://www.bertholdtypes.com/font/akzidenz-grotesk/",
+    "description": "Akzidenz-Grotesk 由柏林 Berthold 铸字厂于 1898 年发布，是最早的商用无衬线字体之一，也是瑞士国际主义排版运动的核心字体。它被认为是 Helvetica 和 Univers 的直接先驱，笔画保留了 19 世纪无衬线的微妙不规则性，相比 Helvetica 更具手工气质与历史厚度。",
+    "spirit": "理性与克制中带着一丝 19 世纪的手工温度——它不追求完美几何，而是以功能性为第一信条，让信息清晰传达。",
+    "usage_advice": "瑞士风格平面设计的灵魂字体，适合导视系统、博物馆海报、企业 VI、极简排版。大字号标题和海报中表现力极强。不适合需要温暖手写感或儿童风格的场景。",
+    "mood_tags": [
+      "经典",
+      "中性",
+      "现代主义",
+      "理性",
+      "克制",
+      "工业"
+    ],
+    "suitable_for": [
+      "海报标题",
+      "瑞士主义排版",
+      "导视系统",
+      "博物馆",
+      "企业VI",
+      "极简海报"
+    ],
+    "not_suitable_for": [
+      "儿童绘本",
+      "手写风格",
+      "巴洛克装饰"
+    ],
+    "similar_fonts": [
+      "helvetica",
+      "inter",
+      "din"
+    ],
+    "pairing_suggestions": [
+      "Akzidenz-Grotesk 大标题 + Garamond 正文，经典瑞士编辑设计组合",
+      "Akzidenz-Grotesk 英文 + 思源黑体中文，国际化物料首选搭配",
+      "Akzidenz-Grotesk 全大写标题 + Bodoni 正文，高对比现代主义海报"
+    ]
+  }
+]
